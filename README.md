@@ -142,7 +142,7 @@ ticketsense/
 ### 1. Set Up Environment & Install Dependencies
 
 ```bash
-cd "e:\New Resume\ticketsense"
+cd "e:\ticketsense"
 python -m venv venv
 venv\Scripts\activate   # On Windows
 # source venv/bin/activate  # On Linux/macOS
