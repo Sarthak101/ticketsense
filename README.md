@@ -326,5 +326,3 @@ tests/test_preprocessing.py::test_batch_clean PASSED
 ## Author
 
 **Sarthak Behl**  
-AI Engineer & Software Engineer  
-[GitHub](https://github.com/Sarthak101) · [LinkedIn](https://linkedin.com/in/sarthakbehl)
