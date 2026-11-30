@@ -1,0 +1,1 @@
+"""TicketSense FastAPI Application Package."""

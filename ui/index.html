@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0e1117">
+  <title>TicketSense - Production Support Ticket Router</title>
+
+  <!-- Typography: IBM Plex Sans & IBM Plex Mono for technical precision -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Design Tokens (frontend-craft systematic scale) */
+    :root {
+      --surface-canvas: #0e1117;
+      --surface-panel: #161b22;
+      --surface-elevated: #1c2128;
+      --surface-sunken: #0b0e14;
+      --surface-interactive: #21262d;
+      --surface-interactive-hover: #30363d;
+
+      --border-default: #30363d;
+      --border-muted: #21262d;
+      --border-subtle: #1b2028;
+      --border-focus: #388bfd;
+
+      --text-primary: #f0f6fc;
+      --text-secondary: #c9d1d9;
+      --text-muted: #8b949e;
+      --text-faint: #484f58;
+
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-tint: rgba(37, 99, 235, 0.12);
+      --accent-border: rgba(37, 99, 235, 0.35);
+
+      --status-success: #238636;
+      --status-success-text: #3fb950;
+      --status-success-bg: rgba(35, 134, 54, 0.15);
+      
+      --status-warning: #9e6a03;
+      --status-warning-text: #d29922;
+      --status-warning-bg: rgba(158, 106, 3, 0.15);
+
+      --status-danger: #da3633;
+      --status-danger-text: #f85149;
+      --status-danger-bg: rgba(218, 54, 51, 0.15);
+
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 8px;
+
+      --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 3px 6px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+    html {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--surface-canvas);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Top Utility Chrome */
+    header {
+      background: var(--surface-panel);
+      border-bottom: 1px solid var(--border-default);
+      padding: 12px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      background: var(--surface-interactive);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-primary);
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-version {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      border: 1px solid var(--border-muted);
+      padding: 1px 6px;
+      border-radius: var(--radius-sm);
+      font-weight: 400;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .spec-tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-muted);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .spec-indicator {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--status-success-text);
+    }
+
+    /* Navigation Tabs */
+    nav.nav-tabs {
+      background: var(--surface-panel);
+      border-bottom: 1px solid var(--border-default);
+      padding: 0 28px;
+      display: flex;
+      gap: 4px;
+    }
+
+    .nav-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 12px 14px;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 140ms ease-out, border-color 140ms ease-out;
+    }
+
+    .nav-tab-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-tab-btn:focus-visible {
+      outline: 2px solid var(--border-focus);
+      outline-offset: -2px;
+    }
+
+    .nav-tab-btn.active {
+      color: var(--text-primary);
+      border-bottom-color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Page Layout Container */
+    main {
+      flex: 1;
+      padding: 24px 28px;
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .view-pane {
+      display: none;
+    }
+
+    .view-pane.active {
+      display: block;
+    }
+
+    /* Grid Layouts */
+    .workbench-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 980px) {
+      .workbench-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Panel Card Structure */
+    .panel {
+      background: var(--surface-panel);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-muted);
+    }
+
+    .panel-heading {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Section Subheads */
+    .section-intro {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    /* Scenario Selector */
+    .scenario-toolbar {
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-muted);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      margin-bottom: 16px;
+    }
+
+    .scenario-title {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .scenario-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .scenario-btn {
+      background: var(--surface-panel);
+      border: 1px solid var(--border-default);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 9px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .scenario-btn:hover {
+      background: var(--surface-interactive);
+      border-color: var(--border-default);
+      color: var(--text-primary);
+    }
+
+    .scenario-btn:focus-visible {
+      outline: 2px solid var(--border-focus);
+      outline-offset: 1px;
+    }
+
+    .scenario-btn .tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    /* Form Fields */
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    label.field-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .field-hint {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    input.input-text, textarea.input-area {
+      width: 100%;
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 9px 12px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.5;
+      transition: border-color 140ms ease-out;
+    }
+
+    input.input-text:focus, textarea.input-area:focus {
+      outline: none;
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 1px var(--border-focus);
+    }
+
+    textarea.input-area {
+      height: 110px;
+      resize: vertical;
+    }
+
+    /* Actions Bar */
+    .action-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-muted);
+    }
+
+    .action-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    .shortcut-note {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    kbd {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-default);
+      border-radius: 3px;
+      padding: 1px 4px;
+      font-size: 10px;
+      color: var(--text-secondary);
+    }
+
+    button.btn {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 120ms ease-out, border-color 120ms ease-out;
+      border: 1px solid transparent;
+    }
+
+    button.btn:focus-visible {
+      outline: 2px solid var(--border-focus);
+      outline-offset: 1px;
+    }
+
+    button.btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    button.btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    button.btn-secondary {
+      background: var(--surface-interactive);
+      border-color: var(--border-default);
+      color: var(--text-secondary);
+    }
+
+    button.btn-secondary:hover {
+      background: var(--surface-interactive-hover);
+      color: var(--text-primary);
+    }
+
+    /* Decision Display Card */
+    .decision-panel {
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .decision-row-primary {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+    }
+
+    .decision-category {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      letter-spacing: -0.3px;
+      text-transform: uppercase;
+    }
+
+    .decision-latency {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--status-success-text);
+      background: var(--status-success-bg);
+      border: 1px solid rgba(35, 134, 54, 0.3);
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+    }
+
+    .decision-meta-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .decision-confidence-val {
+      font-family: var(--font-mono);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Triage Notice (Accessible, Non-Slop Admonition) */
+    .triage-alert-box {
+      background: var(--status-danger-bg);
+      border: 1px solid rgba(218, 54, 51, 0.4);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .triage-alert-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--status-danger-text);
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .triage-alert-body {
+      font-size: 12px;
+      color: #ffccd0;
+      line-height: 1.45;
+    }
+
+    /* Action Summary Box */
+    .action-dispatch-box {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .action-dispatch-box strong {
+      color: var(--text-primary);
+    }
+
+    /* Probabilities Table */
+    .distribution-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .distribution-item {
+      display: grid;
+      grid-template-columns: 110px 1fr 50px;
+      gap: 10px;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .dept-key {
+      font-family: var(--font-mono);
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .dist-track {
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-muted);
+      height: 6px;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .dist-fill {
+      height: 100%;
+      background: var(--border-focus);
+      width: 0%;
+      transition: width 200ms ease-out;
+      border-radius: 3px;
+    }
+
+    .dept-pct {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-align: right;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Feature Attribution Chips */
+    .keywords-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .feature-token {
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: 3px 7px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .feature-weight {
+      color: var(--status-success-text);
+      font-weight: 500;
+    }
+
+    /* Tabular System Telemetry */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 800px) {
+      .telemetry-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .telemetry-card {
+      background: var(--surface-panel);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .telemetry-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .telemetry-value {
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .telemetry-detail {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Data Tables */
+    .table-wrapper {
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      background: var(--surface-panel);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    table.data-table th {
+      background: var(--surface-sunken);
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    table.data-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border-muted);
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tr:hover td {
+      background: var(--surface-elevated);
+      color: var(--text-primary);
+    }
+
+    .tag-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-default);
+      background: var(--surface-sunken);
+      color: var(--text-secondary);
+    }
+
+    /* Architecture Documentation Section */
+    .prose-section {
+      margin-bottom: 24px;
+    }
+
+    .prose-section h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .prose-section p {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .pipeline-cell {
+      background: var(--surface-sunken);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .pipeline-step-idx {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .pipeline-step-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .pipeline-step-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border-default);
+      padding: 16px 28px;
+      background: var(--surface-panel);
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Inline Loading Indicator */
+    .inline-spinner {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: spin 500ms linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top System Bar -->
+  <header>
+    <div class="brand">
+      <div class="brand-mark">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="4 17 10 11 4 5"></polyline>
+          <line x1="12" y1="19" x2="20" y2="19"></line>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">
+          TicketSense
+          <span class="brand-version">v1.0.0</span>
+        </div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="spec-tag">
+        <span class="spec-indicator"></span>
+        <span>LinearSVC (Platt-Calibrated)</span>
+      </div>
+      <div class="spec-tag">
+        <span>SLA &lt; 45ms (Observed ~0.04ms)</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Navigation -->
+  <nav class="nav-tabs">
+    <button class="nav-tab-btn active" onclick="activateTab('tab-triage')">
+      Live Ticket Triage
+    </button>
+    <button class="nav-tab-btn" onclick="activateTab('tab-system')">
+      Architecture & Engineering Rationale
+    </button>
+    <button class="nav-tab-btn" onclick="activateTab('tab-batch')">
+      Batch Inference Simulator
+    </button>
+    <button class="nav-tab-btn" onclick="activateTab('tab-metrics')">
+      Benchmark & Evaluation Metrics
+    </button>
+  </nav>
+
+  <main>
+    <!-- TAB 1: LIVE TICKET TRIAGE -->
+    <section id="tab-triage" class="view-pane active">
+      <div class="workbench-layout">
+        <!-- Input Workbench -->
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-heading">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              Input Ticket Payload
+            </h2>
+            <span class="tag-badge">Real-Time Scoring</span>
+          </div>
+
+          <!-- Scenario Toolbar -->
+          <div class="scenario-toolbar">
+            <span class="scenario-title">Load Sample Test Inquiries:</span>
+            <div class="scenario-pill-row">
+              <button type="button" class="scenario-btn" onclick="applyPreset('api')">
+                <span class="tag">API</span> 504 Timeout
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('billing')">
+                <span class="tag">BILLING</span> Duplicate Invoice
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('cancellation')">
+                <span class="tag">CHURN</span> Cancel Renewal
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('complaint')">
+                <span class="tag">SLA</span> Support Escalation
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('technical')">
+                <span class="tag">BUG</span> Heap OutOfMemory
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('upgrade')">
+                <span class="tag">SALES</span> 50 Enterprise Seats
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('ood')">
+                <span class="tag">OOD</span> Cookie Recipe
+              </button>
+              <button type="button" class="scenario-btn" onclick="applyPreset('ambiguous')">
+                <span class="tag">LOW-CONF</span> Ambiguous Note
+              </button>
+            </div>
+          </div>
+
+          <form id="triageForm" onsubmit="event.preventDefault(); submitTriage();">
+            <div class="field-group">
+              <label class="field-label" for="ticketSubject">
+                <span>Subject Line</span>
+                <span class="field-hint">optional</span>
+              </label>
+              <input type="text" id="ticketSubject" class="input-text" placeholder="e.g. Critical API Outage on /v1/orders webhook delivery">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="ticketBody">
+                <span>Ticket Message Body</span>
+                <span class="field-hint">required</span>
+              </label>
+              <textarea id="ticketBody" class="input-area" placeholder="Paste customer support inquiry, error message, or issue description..."></textarea>
+            </div>
+
+            <div class="action-row">
+              <div class="shortcut-note">
+                Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to classify
+              </div>
+              <div class="action-group">
+                <button type="button" class="btn btn-secondary" onclick="resetForm()">Clear</button>
+                <button type="submit" class="btn btn-primary" id="btnSubmit">
+                  <span>Classify &amp; Route</span>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Telemetry & Decision Result -->
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-heading">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              Routing Decision &amp; Telemetry
+            </h2>
+            <span class="tag-badge" id="slaIndicatorBadge">Sub-45ms SLA</span>
+          </div>
+
+          <!-- Primary Decision Banner -->
+          <div class="decision-panel">
+            <div class="decision-row-primary">
+              <div class="decision-category" id="destCategory">Awaiting Input</div>
+              <div class="decision-latency" id="destLatency">0.00 ms</div>
+            </div>
+            <div class="decision-meta-row">
+              <span>Platt-Calibrated Confidence</span>
+              <span class="decision-confidence-val" id="destConfidence">-- %</span>
+            </div>
+          </div>
+
+          <!-- Safety Guardrail Callout (Human Triage) -->
+          <div class="triage-alert-box" id="triageBox">
+            <div class="triage-alert-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+              Human Triage Flagged
+            </div>
+            <div class="triage-alert-body" id="triageReasonText">
+              Query flagged for manual inspection.
+            </div>
+          </div>
+
+          <!-- Action Recommendation -->
+          <div class="action-dispatch-box" id="actionDispatchBox">
+            <strong>Routing Rationale:</strong> Enter a query or click one of the sample presets to evaluate routing behavior.
+          </div>
+
+          <!-- Probability Distribution -->
+          <label class="field-label" style="margin-bottom:8px;">
+            <span>Class Probability Distribution</span>
+            <span class="field-hint">Sum = 1.00</span>
+          </label>
+          <div class="distribution-list" id="distributionContainer">
+            <div class="distribution-item">
+              <span class="dept-key">api</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+            <div class="distribution-item">
+              <span class="dept-key">billing</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+            <div class="distribution-item">
+              <span class="dept-key">cancellation</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+            <div class="distribution-item">
+              <span class="dept-key">complaint</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+            <div class="distribution-item">
+              <span class="dept-key">technical</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+            <div class="distribution-item">
+              <span class="dept-key">upgrade</span>
+              <div class="dist-track"><div class="dist-fill" style="width: 0%;"></div></div>
+              <span class="dept-pct">0.0%</span>
+            </div>
+          </div>
+
+          <!-- Explainability Token Attributions -->
+          <label class="field-label" style="margin-top:16px;">
+            <span>Key Feature Attributions (Linear Explainability)</span>
+            <span class="field-hint">TF-IDF &times; SVM Weight</span>
+          </label>
+          <div class="keywords-row" id="keywordsContainer">
+            <span style="font-size:12px; color:var(--text-muted);">Word importance weights will appear here.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SYSTEM ARCHITECTURE & ENGINEERING RATIONALE -->
+    <section id="tab-system" class="view-pane">
+      <div class="panel prose-section">
+        <div class="panel-header">
+          <h2 class="panel-heading">System Design &amp; Problem Statement</h2>
+          <span class="tag-badge">MLOps Architecture</span>
+        </div>
+        <p>
+          In enterprise software operations, customer support queues receive high volumes of unorganized messages spanning infrastructure failures, subscription cancellations, billing disputes, and sales expansions. Manual triage typically introduces a <strong>2 to 4 hour routing delay</strong>, increasing ticket churn and customer SLA breach rates.
+        </p>
+
+        <!-- Architectural Comparison Table -->
+        <h3 style="margin-top:20px;">Architecture Decision: Linear SVM vs. Generative LLMs</h3>
+        <p>
+          While modern generative LLMs (such as GPT-4 or Llama 70B) are commonly proposed for text categorization, their latency, per-token cost, and hallucination profiles render them suboptimal for deterministic synchronous routing.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Evaluation Metric</th>
+                <th>Generative LLM (API-Based)</th>
+                <th>TicketSense (Linear SVM + TF-IDF)</th>
+                <th>Operational Impact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Inference Latency</strong></td>
+                <td>600 ms to 1,800 ms</td>
+                <td><strong>0.04 ms</strong> (Single-CPU)</td>
+                <td>Sub-millisecond execution enables in-line webhook routing without timeouts.</td>
+              </tr>
+              <tr>
+                <td><strong>Inference Cost</strong></td>
+                <td>$0.005 to $0.02 per ticket</td>
+                <td><strong>$0.00</strong> (Runs on commodity RAM)</td>
+                <td>Zero recurring token expenditures on 100K+ monthly ticket volumes.</td>
+              </tr>
+              <tr>
+                <td><strong>Determinism</strong></td>
+                <td>Subject to prompt drift &amp; hallucinations</td>
+                <td><strong>Strict Hyperplane Separation</strong></td>
+                <td>Guaranteed mapping into 6 predefined operational departments.</td>
+              </tr>
+              <tr>
+                <td><strong>Explainability</strong></td>
+                <td>Opaque internal attention paths</td>
+                <td><strong>Direct Feature Coefficients</strong></td>
+                <td>Exact linear attribution scores indicate which tokens drove the classification.</td>
+              </tr>
+              <tr>
+                <td><strong>Deployment Footprint</strong></td>
+                <td>Requires GPU server or external vendor API</td>
+                <td><strong>2.6 MB compressed artifact</strong></td>
+                <td>Self-contained, lightweight Docker deployment with zero external network dependencies.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 5-Stage Processing Pipeline -->
+        <h3 style="margin-top:24px;">End-to-End Inference Pipeline</h3>
+        <p>
+          Each incoming inquiry traverses a 5-stage deterministic pipeline:
+        </p>
+
+        <div class="pipeline-grid">
+          <div class="pipeline-cell">
+            <div class="pipeline-step-idx">Stage 1</div>
+            <div class="pipeline-step-title">Text Sanitization</div>
+            <div class="pipeline-step-desc">Regex extraction sanitizes URLs, customer email addresses, and hex trace IDs to prevent data leakage.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-idx">Stage 2</div>
+            <div class="pipeline-step-title">N-Gram Extraction</div>
+            <div class="pipeline-step-desc">Sublinear TF-IDF vectorizer extracts unigrams and bigrams across a 25,000-dimensional vocabulary.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-idx">Stage 3</div>
+            <div class="pipeline-step-title">Calibrated Scoring</div>
+            <div class="pipeline-step-desc">LinearSVC hyperplanes evaluate feature vectors; Platt sigmoid scaling converts margins into true posterior probabilities.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-idx">Stage 4</div>
+            <div class="pipeline-step-title">Safety Guardrails</div>
+            <div class="pipeline-step-desc">Zero-vocabulary trap checks for out-of-distribution content; confidence threshold (&lt;65%) flags ambiguous tickets for triage.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-idx">Stage 5</div>
+            <div class="pipeline-step-title">Dispatch &amp; Attribution</div>
+            <div class="pipeline-step-desc">Routing webhook dispatches payload to destination department with top word importance attribution tokens.</div>
+          </div>
+        </div>
+
+        <!-- 6 Department Profiles -->
+        <h3 style="margin-top:24px;">Target Operational Departments</h3>
+        <div class="pipeline-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>api</code></div>
+            <div class="pipeline-step-desc">REST / GraphQL timeouts, 500/504 gateway errors, broken webhook delivery, invalid authentication tokens.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>billing</code></div>
+            <div class="pipeline-step-desc">Invoice discrepancies, duplicate credit card charges, refund requests, corporate VAT tax validation.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>cancellation</code></div>
+            <div class="pipeline-step-desc">Account closures, contract termination, subscription auto-renewal deactivation, churn prevention.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>complaint</code></div>
+            <div class="pipeline-step-desc">Customer service delays, rude agent conduct, SLA violations, formal dissatisfaction escalations.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>technical</code></div>
+            <div class="pipeline-step-desc">Server crashes, Java OutOfMemoryError dumps, PostgreSQL connection pool exhaustion, application bugs.</div>
+          </div>
+          <div class="pipeline-cell">
+            <div class="pipeline-step-title"><code>upgrade</code></div>
+            <div class="pipeline-step-desc">Transitioning from Starter to Enterprise plan, purchasing additional team seats, feature tier expansions.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BATCH PROCESSOR SIMULATOR -->
+    <section id="tab-batch" class="view-pane">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-heading">High-Throughput Vectorized Batch Simulator</h2>
+          <span class="tag-badge">Vectorized Pipeline</span>
+        </div>
+        <p class="section-intro">
+          Simulate a concurrent burst of 20 enterprise tickets. Demonstrates batch classification throughput and automated triage flag assignment.
+        </p>
+
+        <div style="display:flex; gap:10px; margin-bottom:16px;">
+          <button type="button" class="btn btn-primary" onclick="executeBatchSimulation()" id="btnRunBatch">
+            Run 20-Ticket Batch Simulation
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="exportBatchCsv()" id="btnExportBatch" disabled>
+            Export Predictions (CSV)
+          </button>
+        </div>
+
+        <div class="telemetry-grid" id="batchMetricsRow" style="display:none;">
+          <div class="telemetry-card">
+            <div class="telemetry-label">Processed Count</div>
+            <div class="telemetry-value" id="kpiBatchCount">--</div>
+            <div class="telemetry-detail">Vectorized payload</div>
+          </div>
+          <div class="telemetry-card">
+            <div class="telemetry-label">Total Execution Time</div>
+            <div class="telemetry-value" id="kpiBatchTime">-- ms</div>
+            <div class="telemetry-detail">Full batch duration</div>
+          </div>
+          <div class="telemetry-card">
+            <div class="telemetry-label">Per-Ticket Latency</div>
+            <div class="telemetry-value" id="kpiBatchAvg">-- ms</div>
+            <div class="telemetry-detail">Average per ticket</div>
+          </div>
+          <div class="telemetry-card">
+            <div class="telemetry-label">Triage Flagged</div>
+            <div class="telemetry-value" id="kpiBatchTriage" style="color:var(--status-warning-text);">--</div>
+            <div class="telemetry-detail">Manual review required</div>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width:90px;">Ticket ID</th>
+                <th>Subject &amp; Message Snippet</th>
+                <th style="width:130px;">Routed Queue</th>
+                <th style="width:100px;">Confidence</th>
+                <th style="width:90px;">Latency</th>
+                <th style="width:120px;">Triage Status</th>
+              </tr>
+            </thead>
+            <tbody id="batchTableBody">
+              <tr>
+                <td colspan="6" style="text-align:center; padding:28px; color:var(--text-muted);">
+                  Click &ldquo;Run 20-Ticket Batch Simulation&rdquo; above to execute batch inference.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: METRICS & TELEMETRY -->
+    <section id="tab-metrics" class="view-pane">
+      <div class="telemetry-grid">
+        <div class="telemetry-card">
+          <div class="telemetry-label">Test Macro F1</div>
+          <div class="telemetry-value" style="color:var(--text-primary);">99.49%</div>
+          <div class="telemetry-detail">Held-out 1,170 test tickets</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">5-Fold Stratified CV</div>
+          <div class="telemetry-value" style="color:var(--status-success-text);">99.35%</div>
+          <div class="telemetry-detail">Evaluated on 10,523 tickets</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">P99 Inference Latency</div>
+          <div class="telemetry-value" style="color:var(--text-primary);">0.08 ms</div>
+          <div class="telemetry-detail">SLA requirement &lt; 45.0 ms</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">Cleaned Dataset Volume</div>
+          <div class="telemetry-value">11,693</div>
+          <div class="telemetry-detail">Verified enterprise queries</div>
+        </div>
+      </div>
+
+      <div class="workbench-layout">
+        <!-- Live Benchmark Runner -->
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-heading">Live SLA Benchmark Test</h2>
+            <button type="button" class="btn btn-secondary" onclick="executeBenchmark()" style="padding:4px 10px; font-size:12px;">
+              Run 50 Inferences
+            </button>
+          </div>
+          <p class="section-intro">
+            Executes 50 back-to-back synchronous predictions against the running service and calculates latency distribution percentiles:
+          </p>
+
+          <div class="telemetry-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom:0;">
+            <div class="telemetry-card" style="background:var(--surface-sunken);">
+              <div class="telemetry-label">P50 (Median)</div>
+              <div class="telemetry-value" id="benchP50">-- ms</div>
+            </div>
+            <div class="telemetry-card" style="background:var(--surface-sunken);">
+              <div class="telemetry-label">P95 Latency</div>
+              <div class="telemetry-value" id="benchP95">-- ms</div>
+            </div>
+            <div class="telemetry-card" style="background:var(--surface-sunken);">
+              <div class="telemetry-label">P99 Tail</div>
+              <div class="telemetry-value" id="benchP99">-- ms</div>
+            </div>
+            <div class="telemetry-card" style="background:var(--surface-sunken);">
+              <div class="telemetry-label">Throughput Capacity</div>
+              <div class="telemetry-value" id="benchThroughput">-- /sec</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Per-Class Performance -->
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-heading">Per-Class Test Performance</h2>
+            <span class="tag-badge">Held-Out Set</span>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Class</th>
+                  <th>Precision</th>
+                  <th>Recall</th>
+                  <th>F1-Score</th>
+                  <th>Support</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>api</code></td>
+                  <td>100.0%</td>
+                  <td>99.49%</td>
+                  <td>99.75%</td>
+                  <td>197</td>
+                </tr>
+                <tr>
+                  <td><code>billing</code></td>
+                  <td>98.48%</td>
+                  <td>98.98%</td>
+                  <td>98.73%</td>
+                  <td>197</td>
+                </tr>
+                <tr>
+                  <td><code>cancellation</code></td>
+                  <td>99.47%</td>
+                  <td>99.47%</td>
+                  <td>99.47%</td>
+                  <td>187</td>
+                </tr>
+                <tr>
+                  <td><code>complaint</code></td>
+                  <td>100.0%</td>
+                  <td>100.0%</td>
+                  <td>100.0%</td>
+                  <td>195</td>
+                </tr>
+                <tr>
+                  <td><code>technical</code></td>
+                  <td>99.49%</td>
+                  <td>99.49%</td>
+                  <td>99.49%</td>
+                  <td>198</td>
+                </tr>
+                <tr>
+                  <td><code>upgrade</code></td>
+                  <td>99.49%</td>
+                  <td>99.49%</td>
+                  <td>99.49%</td>
+                  <td>196</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Normalized Confusion Matrix -->
+      <div class="panel" style="margin-top:20px;">
+        <div class="panel-header">
+          <h2 class="panel-heading">Normalized Confusion Matrix Heatmap</h2>
+          <span class="tag-badge">artifacts/confusion_matrix.png</span>
+        </div>
+        <p class="section-intro">
+          Visual correlation between true labels and model predictions. Strong concentration along the primary diagonal indicates minimal cross-department classification bleed.
+        </p>
+        <div style="text-align:center; padding:12px; background:var(--surface-sunken); border-radius:var(--radius-md); border:1px solid var(--border-muted);">
+          <img src="/artifacts/confusion_matrix.png" alt="Normalized Confusion Matrix" style="max-width:100%; max-height:450px; border-radius:var(--radius-sm);" onerror="this.alt='Confusion matrix available at artifacts/confusion_matrix.png';">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean System Footer -->
+  <footer>
+    <div>
+      TicketSense &middot; Supervised NLP Pipeline &middot; Trained on <code>cngchis/Support-Ticket-Router-12K-Cleaned</code>
+    </div>
+    <div>
+      <a href="https://github.com/Sarthak101" target="_blank" rel="noopener">GitHub</a>
+      &middot;
+      <a href="https://linkedin.com/in/sarthakbehl" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    // Tab Activation
+    function activateTab(targetId) {
+      document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.view-pane').forEach(p => p.classList.remove('active'));
+
+      event.currentTarget.classList.add('active');
+      const targetPane = document.getElementById(targetId);
+      if (targetPane) targetPane.classList.add('active');
+    }
+
+    // Operational Department Reference Data
+    const DEPARTMENTS = {
+      api: {
+        name: "API & Integrations",
+        action: "Dispatched to Developer Support On-Call Rotation for API gateway/webhook investigation."
+      },
+      billing: {
+        name: "Billing & Invoicing",
+        action: "Assigned to Financial Operations Queue for invoice audit or payment refund processing."
+      },
+      cancellation: {
+        name: "Cancellations & Churn",
+        action: "Escalated to Customer Retention Specialist queue with prioritized turnaround SLA."
+      },
+      complaint: {
+        name: "Customer Escalations",
+        action: "Forwarded directly to Tier-2 Support Operations Lead for client de-escalation."
+      },
+      technical: {
+        name: "Technical Support",
+        action: "Routed to Platform Engineering Queue for crash log parsing and bug triage."
+      },
+      upgrade: {
+        name: "Sales & Plan Upgrades",
+        action: "Delivered to Enterprise Account Executives to execute license seat expansion."
+      }
+    };
+
+    // Realistic Preset Queries
+    const PRESETS = {
+      api: {
+        subject: "504 Gateway Timeout on Webhook Delivery",
+        text: "The REST API endpoint POST /v1/orders is failing with HTTP 504 Gateway Timeout error on high load. Our webhook callbacks are dropping."
+      },
+      billing: {
+        subject: "Dispute regarding duplicate invoice charge",
+        text: "I noticed a duplicate charge of $349 on my Visa credit card statement for last month's invoice INV-90412. Please process a refund."
+      },
+      cancellation: {
+        subject: "Cancel company subscription",
+        text: "Please cancel our company subscription renewal before the next cycle and disable auto-debit payments immediately."
+      },
+      complaint: {
+        subject: "Unacceptable delay and rude support agent",
+        text: "I am extremely disappointed with the unhelpful response from your customer support agent. It has been 4 days without any update."
+      },
+      technical: {
+        subject: "Application crash with OutOfMemoryError",
+        text: "The web application crashed with an unhandled OutOfMemoryError heap dump on the primary Linux production node."
+      },
+      upgrade: {
+        subject: "Upgrade to Enterprise Tier",
+        text: "We need to upgrade our workspace from Professional to the Enterprise plan and purchase 50 additional user seats."
+      },
+      ood: {
+        subject: "Cookie recipe request",
+        text: "Can you please share your grandmother's secret recipe for chewy chocolate chip cookies with brown sugar?"
+      },
+      ambiguous: {
+        subject: "Quick question",
+        text: "Hello, I just wanted to leave a quick comment about something."
+      }
+    };
+
+    function applyPreset(key) {
+      const p = PRESETS[key];
+      if (p) {
+        document.getElementById('ticketSubject').value = p.subject;
+        document.getElementById('ticketBody').value = p.text;
+        submitTriage();
+      }
+    }
+
+    function resetForm() {
+      document.getElementById('ticketSubject').value = '';
+      document.getElementById('ticketBody').value = '';
+      document.getElementById('ticketBody').focus();
+    }
+
+    // Keyboard Shortcut (Ctrl+Enter / Cmd+Enter)
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+        const activeTab = document.getElementById('tab-triage');
+        if (activeTab && activeTab.classList.contains('active')) {
+          submitTriage();
+        }
+      }
+    });
+
+    // Single Prediction Dispatch
+    async function submitTriage() {
+      const bodyText = document.getElementById('ticketBody').value.trim();
+      const subjectText = document.getElementById('ticketSubject').value.trim();
+      const submitBtn = document.getElementById('btnSubmit');
+
+      if (!bodyText) {
+        alert("Please enter a ticket message or select a sample scenario.");
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<span class="inline-spinner"></span> Routing...`;
+
+      try {
+        const response = await fetch('/api/v1/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text: bodyText,
+            subject: subjectText,
+            ticket_id: `TIC-${Date.now().toString().slice(-5)}`
+          })
+        });
+
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        renderTriageResult(data);
+      } catch (err) {
+        alert("Classification Error: " + err.message);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = `<span>Classify &amp; Route</span>`;
+      }
+    }
+
+    function renderTriageResult(data) {
+      const category = data.predicted_category;
+      const dept = DEPARTMENTS[category] || { name: category, action: "Dispatched to general queue." };
+      const confPct = (data.confidence_score * 100).toFixed(1);
+
+      // Decision Card
+      document.getElementById('destCategory').innerText = category;
+      document.getElementById('destLatency').innerText = `${data.latency_ms.toFixed(2)} ms`;
+      document.getElementById('destConfidence').innerText = `${confPct} %`;
+
+      // Triage Guardrail
+      const triageBox = document.getElementById('triageBox');
+      if (data.needs_human_triage) {
+        triageBox.style.display = 'block';
+        document.getElementById('triageReasonText').innerText = data.triage_reason;
+      } else {
+        triageBox.style.display = 'none';
+      }
+
+      // Action Dispatch Box
+      const actionBox = document.getElementById('actionDispatchBox');
+      if (data.needs_human_triage) {
+        actionBox.innerHTML = `
+          <strong>Action: Escalated for Human Review.</strong><br>
+          Query contains ambiguous intent or zero recognizable enterprise domain vocabulary.
+        `;
+      } else {
+        actionBox.innerHTML = `
+          <strong>Action: ${dept.action}</strong><br>
+          <span style="color:var(--text-muted); font-size:12px;">Matched department: <strong>${dept.name}</strong> with ${confPct}% certainty.</span>
+        `;
+      }
+
+      // Probabilities Rendering
+      const distContainer = document.getElementById('distributionContainer');
+      distContainer.innerHTML = '';
+      data.probabilities.forEach(p => {
+        const pct = (p.probability * 100).toFixed(1);
+        distContainer.innerHTML += `
+          <div class="distribution-item">
+            <span class="dept-key">${p.category}</span>
+            <div class="dist-track"><div class="dist-fill" style="width: ${pct}%;"></div></div>
+            <span class="dept-pct">${pct}%</span>
+          </div>
+        `;
+      });
+
+      // Feature Attributions
+      const kwContainer = document.getElementById('keywordsContainer');
+      kwContainer.innerHTML = '';
+      if (data.top_features && data.top_features.length > 0) {
+        data.top_features.forEach(f => {
+          kwContainer.innerHTML += `
+            <div class="feature-token">
+              <span>${f.word}</span>
+              <span class="feature-weight">+${f.importance.toFixed(3)}</span>
+            </div>
+          `;
+        });
+      } else {
+        kwContainer.innerHTML = `<span style="font-size:12px; color:var(--text-muted);">Zero recognizable domain features detected (OOD Trap Triggered).</span>`;
+      }
+    }
+
+    // Batch Simulator
+    let batchStore = [];
+    const BATCH_PAYLOADS = [
+      { id: "T-101", subject: "Webhook Outage", text: "REST API webhook signature validation returns 500 internal server error." },
+      { id: "T-102", subject: "Refund Request", text: "Please process a refund for invoice INV-9923 charged twice." },
+      { id: "T-103", subject: "Cancel Plan", text: "Cancel our monthly subscription and delete all stored team data." },
+      { id: "T-104", subject: "Complaint", text: "Your support team took 4 days to respond to an urgent enterprise ticket." },
+      { id: "T-105", subject: "Server Crash", text: "Docker daemon on worker node 4 crashed due to segmentation fault." },
+      { id: "T-106", subject: "Plan Upgrade", text: "We want to upgrade from Starter to Business Tier with 20 seats." },
+      { id: "T-107", subject: "Rate Limit Issue", text: "API rate limit 429 received even though we are within 1000 req/min quota." },
+      { id: "T-108", subject: "VAT Invoice", text: "Need updated corporate tax invoice with our European VAT registration number." },
+      { id: "T-109", subject: "Stop Billing", text: "Terminate recurring credit card auto-debit payments immediately." },
+      { id: "T-110", subject: "Bad Support", text: "Completely dissatisfied with service quality and rude communications." },
+      { id: "T-111", subject: "DB Connection", text: "PostgreSQL connection pool exhausted with fatal too many clients error." },
+      { id: "T-112", subject: "Upgrade Seats", text: "How much does it cost to add 15 more user licenses to our account?" },
+      { id: "T-113", subject: "GraphQL Error", text: "GraphQL schema query field userProfile returns null on valid JWT." },
+      { id: "T-114", subject: "Dispute", text: "Unrecognized credit card charge of $120 on July 14th statement." },
+      { id: "T-115", subject: "Close Account", text: "Please permanently deactivate our organization workspace account." },
+      { id: "T-116", subject: "Escalation", text: "Escalating this ticket to manager due to lack of SLA compliance." },
+      { id: "T-117", subject: "Memory Leak", text: "Memory usage grows continuously until kernel OOM killer terminates app." },
+      { id: "T-118", subject: "Enterprise Sales", text: "We would like to speak with sales to upgrade to custom enterprise plan." },
+      { id: "T-119", subject: "Recipe Question", text: "What is the best temperature to bake chocolate chip cookies in an oven?" },
+      { id: "T-120", subject: "Quick Comment", text: "Hey team just wanted to drop a quick hello note." }
+    ];
+
+    async function executeBatchSimulation() {
+      const runBtn = document.getElementById('btnRunBatch');
+      runBtn.disabled = true;
+      runBtn.innerHTML = `<span class="inline-spinner"></span> Simulating...`;
+
+      try {
+        const payload = {
+          tickets: BATCH_PAYLOADS.map(t => ({
+            ticket_id: t.id,
+            subject: t.subject,
+            text: t.text
+          }))
+        };
+
+        const res = await fetch('/api/v1/predict/batch', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        batchStore = data.predictions;
+
+        // Metrics Row
+        document.getElementById('batchMetricsRow').style.display = 'grid';
+        document.getElementById('kpiBatchCount').innerText = data.total_processed;
+        document.getElementById('kpiBatchTime').innerText = `${data.total_latency_ms.toFixed(2)} ms`;
+        document.getElementById('kpiBatchAvg').innerText = `${data.avg_latency_ms.toFixed(2)} ms`;
+
+        const triageCount = data.predictions.filter(p => p.needs_human_triage).length;
+        document.getElementById('kpiBatchTriage').innerText = triageCount;
+
+        // Table
+        const tbody = document.getElementById('batchTableBody');
+        tbody.innerHTML = '';
+        data.predictions.forEach((p, idx) => {
+          const original = BATCH_PAYLOADS[idx];
+          const confPct = (p.confidence_score * 100).toFixed(1);
+          const triageLabel = p.needs_human_triage 
+            ? `<span style="color:var(--status-danger-text); font-weight:600;">Flagged Review</span>`
+            : `<span style="color:var(--status-success-text);">Auto Dispatched</span>`;
+
+          tbody.innerHTML += `
+            <tr>
+              <td><code>${p.ticket_id}</code></td>
+              <td style="max-width:320px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${original.text}">
+                <strong>${original.subject}:</strong> ${original.text}
+              </td>
+              <td><code>${p.predicted_category}</code></td>
+              <td>${confPct}%</td>
+              <td>${p.latency_ms.toFixed(2)} ms</td>
+              <td>${triageLabel}</td>
+            </tr>
+          `;
+        });
+
+        document.getElementById('btnExportBatch').disabled = false;
+      } catch (err) {
+        alert("Batch execution error: " + err.message);
+      } finally {
+        runBtn.disabled = false;
+        runBtn.innerText = "Run 20-Ticket Batch Simulation";
+      }
+    }
+
+    function exportBatchCsv() {
+      if (!batchStore || batchStore.length === 0) return;
+      let csv = "ticket_id,assigned_queue,confidence_score,latency_ms,needs_human_triage\n";
+      batchStore.forEach(r => {
+        csv += `"${r.ticket_id}","${r.predicted_category}",${r.confidence_score},${r.latency_ms},${r.needs_human_triage}\n`;
+      });
+
+      const blob = new Blob([csv], { type: 'text/csv' });
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `ticketsense_predictions_${Date.now()}.csv`;
+      a.click();
+      window.URL.revokeObjectURL(url);
+    }
+
+    // Benchmark Runner
+    async function executeBenchmark() {
+      const btn = event.currentTarget;
+      btn.disabled = true;
+      btn.innerHTML = `<span class="inline-spinner"></span> Benchmarking...`;
+
+      try {
+        const res = await fetch('/api/v1/benchmark');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        document.getElementById('benchP50').innerText = `${data.p50_latency_ms.toFixed(2)} ms`;
+        document.getElementById('benchP95').innerText = `${data.p95_latency_ms.toFixed(2)} ms`;
+        document.getElementById('benchP99').innerText = `${data.p99_latency_ms.toFixed(2)} ms`;
+        document.getElementById('benchThroughput').innerText = `${data.samples_per_second.toLocaleString()} req/s`;
+      } catch (err) {
+        alert("Benchmark error: " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.innerText = "Run 50 Inferences";
+      }
+    }
+
+    // Initial Setup
+    window.addEventListener('DOMContentLoaded', () => {
+      executeBenchmark();
+      applyPreset('api');
+    });
+  </script>
+</body>
+</html>

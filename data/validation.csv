@@ -1,0 +1,1170 @@
+text,category,length
+What are the options if I want to dispute a charge on my bill?,billing,62
+I see that my monthly fee has changed. Can you explain the reason behind that?,billing,78
+What’s the best way to keep track of my usage against the API limits?,api,69
+"Your representatives seem completely unhelpful, and it's frustrating.",complaint,69
+Could you explain why my bill is higher than last month’s? This doesn’t make sense to me.,billing,89
+Can you assist me in disputing a charge that looks incorrect?,billing,61
+I just want to make sure I won’t be charged again next month.,cancellation,61
+How can I stop my subscription? I don’t want it anymore.,cancellation,56
+I'm not sure how to handle errors returned by the API. Any tips?,api,64
+"The system doesn't recognize my login credentials, even though I know they're correct.",technical,86
+How do I go about terminating my account effectively?,cancellation,53
+I’m having issues syncing my account—nothing updates on my end.,technical,63
+"I tried using the new feature you released, but it doesn’t seem to work as described.",technical,85
+"Every time I navigate to a different page, the app crashes. This is getting old.",technical,80
+"Honestly, I’m just really disappointed in how poorly I’ve been treated as a customer.",complaint,85
+"I'm struggling to find documentation on your API endpoints, can you help?",api,73
+Is it possible to trial the premium features before I commit to an upgrade?,upgrade,75
+I’m considering a downgrade because I don’t use all the features currently—what do I need to do?,upgrade,96
+Is this how you treat your customers? I'm really annoyed.,complaint,57
+The app keeps asking me to log in again for no reason.,technical,54
+"Every time I reach out, it feels like I'm speaking to a brick wall.",complaint,67
+Are there any known issues with your API that I should be aware of?,api,67
+Can you let me know if there are any upcoming charges I should be aware of?,billing,75
+I’m getting a CORS error while trying to access the API. What’s the fix?,api,72
+Can I move from my current plan to a higher tier without losing my data?,upgrade,72
+Can you help me cancel my account? I'm not using it anymore.,cancellation,60
+This is not what I signed up for; I expect better than this.,complaint,60
+I'm interested in the new features offered in the Enterprise plan. Could you share more?,upgrade,88
+Can you help me with the cancellation process? I want to stop it now.,cancellation,69
+"I would like to cancel my service today, please.",cancellation,48
+I’m really upset because I’ve been double charged for two months. What can we do about this?,billing,92
+How do I troubleshoot failed webhook requests on my server?,api,59
+I’d appreciate some guidance on how to upgrade to the best package for me.,upgrade,74
+"I thought my experience was a fluke, but it's happening again.",complaint,62
+Can I use your API with basic authentication instead of OAuth?,api,62
+"I tried reinstalling the app, but I’m still facing the same issues.",technical,67
+How can I use the SDK to integrate with your API more efficiently?,api,66
+I'd like to cancel my account and ensure I won't be charged anymore.,cancellation,68
+I’m done with this service; I need to cancel my subscription now.,cancellation,65
+I really need to understand why my subscription costs seem to fluctuate each month.,billing,83
+"I attempted to reset my password, but I’m getting an error every time.",technical,70
+I didn’t receive a refund that was promised to me. Can you check on that?,billing,73
+The settings menu is not responding when I click it—ugh!,technical,56
+"The link to the support page is broken, and I need assistance.",technical,62
+Why did my subscription price change without any notice?,billing,56
+"Hey, I noticed my API usage is almost maxed out. How can I check my current usage stats?",api,88
+I’m a bit confused about how to upgrade. Can you guide me through it?,upgrade,69
+I've reached out multiple times and have yet to receive any help—this is ridiculous!,complaint,84
+I’ve decided to discontinue my account. Please proceed with the cancellation.,cancellation,77
+I can't seem to find the correct endpoint for uploading images. Can you point me in the right direction?,api,104
+Why is the website so slow today? It’s almost unusable.,technical,55
+Please process the cancellation of my service.,cancellation,46
+I've been left in the dark far too long; this isn't acceptable.,complaint,63
+"I don't want to escalate my issue, but I'm out of options here.",complaint,63
+My API calls are returning a 401 error. I think it might be an authentication issue. Any ideas?,api,95
+I’m interested in the higher tier subscription. What’s included?,upgrade,64
+The notifications aren't popping up anymore. Can you look into that?,technical,68
+I noticed that the reporting tool is displaying incorrect data.,technical,63
+"I'm really frustrated with this service, and I want to cancel.",cancellation,62
+I'm feeling overwhelmed with the choices. Can I get some help upgrading?,upgrade,72
+I can't believe how poor the service has been lately; it's very disappointing.,complaint,78
+"I thought things would improve, but it's only gotten worse.",complaint,59
+I heard about the new features in the Business plan—how do I switch my subscription?,upgrade,84
+My data seems to be missing from my dashboard; can you look into that?,technical,70
+Are there any SDKs available for Python? I’d prefer to work with that.,api,70
+I think I was billed incorrectly; my subscription hasn’t changed.,billing,65
+"It feels like no one cares about customer issues, which is very disheartening.",complaint,78
+I’m not sure why my payment didn't go through. Can you assist?,billing,62
+I'm having trouble retrieving data from the API; can someone help?,api,66
+"Every time I try to refresh the page, it shows a ‘Server Error’ message.",technical,72
+Can I try the Enterprise features before committing to that plan?,upgrade,65
+The response payload from your API seems inconsistent. Can someone look into it?,api,80
+"If I upgrade my plan now, do I get a discount for the first month?",upgrade,66
+I need clarification on a charge that appeared on my statement.,billing,63
+I keep getting timeout errors when I try to fetch data from the API; what should I do?,api,86
+What headers do I need to include for a valid API request?,api,58
+"I’ve tried clearing my cache, but the app still won’t load properly.",technical,68
+Can you clarify what the different endpoints are for fetching user data?,api,72
+I'm really frustrated because the notifications aren't working at all!,technical,70
+Is there a way to check my billing history? I want to make sure everything's accurate.,billing,86
+The search function isn't working at all—nothing pops up when I type.,technical,69
+I think I was overcharged this month. Can you help me figure it out?,billing,68
+I’m running out of patience with this; something needs to change immediately.,complaint,77
+I’d like to know more about the benefits of switching to the Premium plan.,upgrade,74
+I'm considering upgrading to the Business plan. What additional features do I get?,upgrade,82
+"I didn’t realize my subscription was auto-renewing, and now I want a refund. Can you assist?",billing,92
+"Whenever I try to open the help section, it takes forever to load.",technical,66
+Can you send me an updated invoice? The last one was incorrect.,billing,63
+"I thought the update would fix the bugs, but I’m still experiencing crashes.",technical,76
+How do I subscribe to webhooks for event notifications?,api,55
+I want out of this subscription; cancel it for me.,cancellation,50
+What happens to my current features if I switch to a different plan?,upgrade,68
+"My authentication token keeps failing, what am I doing wrong?",api,61
+I noticed a bug in the payment processing; it's not working correctly.,technical,70
+Are there any specific libraries you recommend for working with your SDK?,api,73
+I’m reaching out to get my account cancelled before the next billing cycle.,cancellation,75
+I need guidance on how to set up webhooks correctly.,api,52
+I'm done with my subscription; let's get this cancellation taken care of.,cancellation,73
+The lack of communication from your support team is beyond frustrating.,complaint,71
+Please stop my subscription; I won’t be needing it anymore.,cancellation,59
+I'm really unhappy with how my issue was handled.,complaint,49
+"I've reached out multiple times, and still no one has gotten back to me.",complaint,72
+I think I’ve been billed for a service I didn’t sign up for. What can I do about that?,billing,86
+I'm thinking about moving to the Business plan. What are the benefits?,upgrade,70
+Please delete my account; I won't be using it anymore.,cancellation,54
+"Hey, I want to explore the Enterprise features. Can you help?",upgrade,61
+I just noticed that there was a discrepancy with my invoice amount. Can we sort this out?,billing,89
+I was charged for a service I didn't use. Is it possible to get a refund?,billing,73
+I’d like to confirm how often webhooks are sent out for updates.,api,64
+I just learned about some premium features. How can I access them?,upgrade,66
+The template I’m trying to use isn’t loading. What’s wrong with it?,technical,67
+Is there a way to get notified when my API key is about to expire?,api,66
+I have an issue with the import feature; it fails halfway through.,technical,66
+"I thought the bugs were fixed in the last update, but they’re still here!",technical,73
+Can I get a temporary trial of the Premium features before committing to an upgrade?,upgrade,84
+Are there any updates to the API that I should be aware of?,api,59
+Is anyone else having issues with the software not responding?,technical,62
+Are there any costs associated with downgrading my subscription?,upgrade,64
+I’m really fed up with the lack of communication from your side.,complaint,64
+I don't want to continue with my current plan. Please cancel it.,cancellation,64
+Could you explain why my monthly subscription fee went up this time?,billing,68
+Why am I seeing a late fee on my account? I paid on time!,billing,57
+Is it common for the webhook to take a while to trigger? I'm concerned something is wrong.,api,90
+I’m so tired of this back-and-forth with no resolution in sight.,complaint,64
+"Every time I try to access my profile settings, the app freezes. It's really frustrating!",technical,89
+"I'd like to go ahead and cancel my account, please.",cancellation,51
+"The page won’t refresh, and it’s stuck on loading for ages.",technical,59
+What happens to my existing features if I decide to downgrade?,upgrade,62
+What should I do if I hit the API rate limit? Will my requests start failing?,api,77
+This wait is absurd! I deserve better service than what I’m getting.,complaint,68
+Can you check if my refund request was processed? I haven't seen it yet.,billing,72
+This level of service is just not what I signed up for.,complaint,55
+I can't seem to get the webhook to work with my application. Any advice?,api,72
+What should I do if I find that the upgraded plan is not what I expected?,upgrade,73
+Why was I charged for a service that was supposed to be free for the trial period?,billing,82
+Can I use multiple API keys with my account for different services?,api,67
+What should I do if my API key has been compromised?,api,52
+"I just want to cancel, it's too much hassle for me.",cancellation,51
+"Whenever I try to edit my profile, I get a '403 Forbidden' error. Help!",technical,71
+I can't understand why it's taken this long to resolve my issues.,complaint,65
+Could you clarify the recent price hike? I’m a bit taken aback by the increase.,billing,79
+I want out of my subscription; please take care of it for me.,cancellation,61
+"I want to upgrade, but I'm not sure which plan suits me best. Can you help?",upgrade,75
+I expected better from a company of your stature.,complaint,49
+"I’m trying to access the API from a different server, but it’s failing. Is there an IP whitelist?",api,97
+"I want to switch plans, but I'm not sure what’s best for me. Can you advise?",upgrade,76
+It seems like the app is constantly buffering. It's really slowing me down.,technical,75
+Is there a way to test API endpoints without affecting live data?,api,65
+How often can I change my subscription plan if I want to keep switching?,upgrade,72
+I’m frustrated with this service and want to cancel it.,cancellation,55
+I'm curious if you offer any SDKs specifically for mobile app development.,api,74
+I just want to confirm cancellation of my account; it’s no longer needed.,cancellation,73
+I have made up my mind to cancel my account without any renewal.,cancellation,64
+"I’m not satisfied, so I'd like to cancel my plan now.",cancellation,53
+I just encountered a strange error code while trying to save my work. What does it mean?,technical,88
+"I’m trying to budget, but I don’t understand why my bill fluctuates so much.",billing,76
+I can't seem to upload any files; it just keeps failing.,technical,56
+I would like to know if your API supports batching multiple requests.,api,69
+"Each time I try to generate a report, I receive an error code I don't understand.",technical,81
+Why is the app freezing every time I attempt to use the search function?,technical,72
+"I’ve been overcharged for several months, and I’d like to discuss this issue further.",billing,85
+I want to cancel my subscription now; I’m done with it.,cancellation,55
+Can you help? The notifications feature isn't sending me alerts like it used to.,technical,80
+Are there any specific headers I need to include in my API requests?,api,68
+I’m requesting cancellation of my plan starting today.,cancellation,54
+It seems like the new update broke a few features; it’s not working like it used to.,technical,84
+"I used a promo code last month, but I don't see the discount applied. What gives?",billing,81
+Can I get a confirmation that my account is canceled?,cancellation,53
+I really need to cancel my membership; it's not what I expected.,cancellation,64
+Can you walk me through the process of using the SDK with my project?,api,69
+Can you please help me cancel my subscription? I don’t want to continue.,cancellation,72
+"My dashboard won't load properly, and I've cleared my cache multiple times. What else can I do?",technical,95
+I don’t want to continue with this service; please cancel my subscription.,cancellation,74
+"Every time I try to print a document, the app freezes completely.",technical,65
+The website is running super slow today. It’s almost unusable.,technical,62
+I’m having trouble with the compatibility of the app on my device.,technical,66
+What should I do if my callback URL for webhooks changes?,api,57
+"Every time I try to use the app, it’s just freezing on me.",technical,58
+I need a detailed breakdown of my last invoice to understand the charges better.,billing,80
+Stop all charges on my account. I want to cancel.,cancellation,49
+How do I set up two-factor authentication for API access?,api,57
+Is there a way to get more storage by upgrading my current plan?,upgrade,64
+My app's integration isn't working as expected. Do you have any troubleshooting steps?,api,86
+I’m looking to switch to an annual plan to save some money. What’s the best way to do that?,upgrade,91
+"This is too expensive for me, so I want to cancel my subscription.",cancellation,66
+Is switching from one plan to another straightforward? I’m ready for an upgrade.,upgrade,80
+Why is my API request failing? I'm getting a 403 error.,api,55
+I need to cancel my subscription right away. Thanks for your help!,cancellation,66
+I need clarity on the taxes applied to my invoice. It seems unusually high.,billing,75
+Can you please tell me if my payment went through? I didn’t get a confirmation.,billing,79
+The filters in the report section aren't functioning properly; I can't narrow down my search.,technical,93
+Do you have any recommendations for libraries to use with your API?,api,67
+Can you tell me if there’s a way to test the API without affecting my live data?,api,80
+"I'm trying to get my API calls to work in Python, but I'm having trouble with the syntax.",api,89
+You really need to improve your response times; this is absurd.,complaint,63
+I think I was billed incorrectly for my subscription. Can we go over the charges?,billing,81
+Can you help me? The app crashes every time I try to create a new account.,technical,74
+I've decided to terminate my subscription. Please process it ASAP.,cancellation,66
+"I signed up for a promotional rate, but my latest bill doesn’t reflect that. Can someone look into this?",billing,104
+The app keeps logging me out unexpectedly. It’s driving me crazy!,technical,65
+I’ve been double-charged for my subscription this month. What’s going on?,billing,73
+Are there any restrictions on data types that can be sent through the API?,api,74
+"I didn’t find value in my subscription, so I’d like to cancel it.",cancellation,65
+Is there a dedicated support channel for API-related issues? I need quick help.,api,79
+I’d like to dispute a charge I see on my statement. What’s the process for that?,billing,80
+I want to discontinue my membership; please take care of it.,cancellation,60
+Could you let me know if the API supports pagination for large data sets?,api,73
+"I can't believe how long I've been waiting for help, this is beyond unacceptable.",complaint,81
+"When I needed help the most, your team completely dropped the ball. Very frustrating!",complaint,85
+I’m getting rate-limited even though I’m well below the limit. What’s going on?,api,79
+What happens if I exceed the API rate limit? Will my requests get blocked?,api,74
+Is there a testing environment for your API? I don't want to mess up my live data.,api,82
+Please ensure that my subscription is canceled before the next billing cycle.,cancellation,77
+Can you assist me in closing my account? I'm done with it.,cancellation,58
+"I’ve been thinking about downgrading, but I don’t want to lose important features. Can you help?",upgrade,96
+This is my final request to cancel my account.,cancellation,46
+I keep receiving a '403 forbidden' error message when trying to access certain features.,technical,88
+What happens to my existing features if I downgrade my plan?,upgrade,60
+What’s the quickest way to upgrade to the highest tier plan?,upgrade,60
+"My application relies heavily on your API, and I need to ensure I'm complying with the usage policies. Can you provide me with those details?",api,141
+"I want to cancel my account, it's just not working out for me.",cancellation,62
+"The app keeps giving me a 'Permission Denied' message, even though I’m logged in.",technical,81
+"I've tried to be patient, but this level of service is just infuriating.",complaint,72
+"I don’t find value in my subscription anymore, so I want to cancel it.",cancellation,70
+"The status bar is stuck, and it won’t let me proceed any further.",technical,65
+I’m looking for more features. What’s the next best plan to upgrade to?,upgrade,71
+How quick is the upgrade process? I’d like to get started soon.,upgrade,63
+Can someone explain why the app crashes every time I open it? It’s really frustrating!,technical,86
+I'd like to switch to the annual plan instead of monthly. How do I do that?,upgrade,75
+How often does the API refresh its data? I need to know how current the information is.,api,87
+"Honestly, I'm beyond frustrated with your lack of support. Something needs to change.",complaint,85
+I can't express enough how displeased I am with your service.,complaint,61
+I expected much more from such a reputed company.,complaint,49
+The latest update broke something; my dashboard layout is completely off.,technical,73
+I’m officially requesting to cancel my subscription today.,cancellation,58
+The feature to tag users in comments isn’t responding; is this a known issue?,technical,77
+"I was supposed to receive a discount on my plan, but it's not reflected on my bill.",billing,83
+Can I access the API without an API key? What are the restrictions?,api,67
+I'm really frustrated; I expected more professionalism.,complaint,55
+I heard about some great features in the Pro plan. How can I upgrade to that?,upgrade,77
+I can't access any of my projects; it keeps saying there's an internal server error.,technical,84
+What’s the proper way to include the API key in my requests?,api,60
+I can't express how frustrated I am with your lack of response.,complaint,63
+I need clarification on my last bill. I’m seeing some unfamiliar terms.,billing,71
+The information in the API response seems inconsistent. Can someone take a look at it?,api,86
+I feel ignored and unvalued as a customer.,complaint,42
+How long will it take for my upgrade to take effect after I pay?,upgrade,64
+I can't express how unhappy I am with the lack of communication on your part.,complaint,77
+You're losing a long-time customer because of poor service.,complaint,59
+Can you give me a rundown of my current plan and its costs?,billing,59
+Do I need to include the API version in every request URL?,api,58
+The download link for the latest update isn’t working; I can’t get it to start.,technical,79
+What’s the process for getting a refund if I was billed incorrectly?,billing,68
+My last invoice was for an amount I didn’t expect. Can you break down the charges for me?,billing,89
+Why is the mobile app so slow? It used to work fine.,technical,52
+Can I receive a detailed statement for my account? I need it for my records.,billing,76
+Can you help me close my account for good?,cancellation,42
+"I expected much better service from your company, but this has been a nightmare.",complaint,80
+I wish the app was more stable. It's crashing nearly every day now.,technical,67
+I'm struggling with the JSON structure of the API responses; can you provide an example?,api,88
+I want to explore the advanced features of the Enterprise plan. Can you help?,upgrade,77
+"I’m really frustrated with the inconsistency of the API responses, can someone look into this?",api,94
+Why am I seeing outdated information? I thought this was real-time!,technical,67
+Can you tell me what additional features I would get if I upgrade to the Pro version?,upgrade,85
+I'd like to change my plan from Basic to Advanced. How can I do that?,upgrade,69
+I keep hearing about the cool features in the Business plan. How do I switch to that?,upgrade,85
+Can you confirm the cancellation of my account? I don’t want to renew.,cancellation,70
+I really need someone to take my complaint seriously; this can’t keep happening.,complaint,80
+I've had such a negative experience that I'm seriously contemplating leaving your service.,complaint,90
+Could you explain how my charges are calculated? I'm a bit confused.,billing,68
+I'm unable to change my email settings; the page keeps timing out.,technical,66
+"My profile picture won’t upload, and I’ve tried multiple times. Any advice?",technical,75
+Can you clarify what the maximum number of requests per minute is for your API?,api,79
+"I think it's time to cancel my subscription, please assist.",cancellation,59
+I just checked my statement and noticed a fee I don’t recall agreeing to. Can you help?,billing,87
+I received an error message while trying to upload a document. Can you help me?,technical,79
+Can you help me upgrade to the Business plan? I'm interested in the additional features.,upgrade,88
+Is there a way to dispute a charge on my account? It doesn't seem right.,billing,72
+I've decided to cancel my membership. It's not working out for me.,cancellation,66
+It's been days since I reached out and still no word from you.,complaint,62
+Can you send me a comparison of all the subscription plans? I want to see what the upgrades entail.,upgrade,99
+Can you help me switch to the Premium plan?,upgrade,43
+"I tried restarting my device, but the software still crashes whenever I attempt to save changes.",technical,96
+I need to cancel my trial before I get charged.,cancellation,47
+Can you break down the charges for this month’s bill? It seems higher than usual.,billing,81
+I've had nothing but issues since I started using your service. What happened?,complaint,78
+This is just not what I signed up for; I thought you valued customers.,complaint,70
+The lack of communication is driving me nuts. I feel completely in the dark here!,complaint,81
+Can you confirm the cancellation of my subscription?,cancellation,52
+"Help! The reports page is showing incorrect data, and it's driving me crazy.",technical,76
+Can you tell me how to check the usage stats and logs for my API calls?,api,71
+"Can I upgrade my current plan right away, or is there a waiting period?",upgrade,71
+"I've been a loyal customer for years, but this service is making me reconsider.",complaint,79
+Will I lose any features if I decide to downgrade my plan?,upgrade,58
+How do I go about downgrading my current subscription?,upgrade,54
+Can you explain how taxes are calculated on my invoice? I want to be clear on that.,billing,83
+I realized I don't need this service anymore. How can I cancel?,cancellation,63
+"Wow, this is the most unhelpful customer support I’ve encountered. I'm really frustrated.",complaint,89
+Can you clarify if there are restrictions on the types of integrations we can build with your API?,api,98
+I want to stop my payments and cancel my plan.,cancellation,46
+I don’t understand the additional fees on my invoice. Can you break them down for me?,billing,85
+Can I get a breakdown of the charges on my latest invoice?,billing,58
+I never thought I'd feel so let down by your company.,complaint,53
+It's been a nightmare dealing with your support team.,complaint,53
+The notifications are coming in late or not at all; this is really causing issues.,technical,82
+I’m really frustrated with my current setup. How can I downgrade without hassle?,upgrade,80
+Can you tell me why the login page keeps saying ‘unresponsive’?,technical,63
+Can I use the API without an API key? Just exploring options here.,api,66
+"This is my request to cancel my service, please.",cancellation,48
+Do you have a sandbox environment for testing API calls?,api,56
+I wish someone would take my complaint seriously for once.,complaint,58
+How long does it take to process an upgrade to the Premium plan?,upgrade,64
+This is the most frustrating experience I've ever had with customer service.,complaint,76
+This isn’t working for me; please end my subscription.,cancellation,54
+I’ve been charged for a service I didn’t authorize. How do I dispute that?,billing,74
+"I’d like to cancel, but how do I make sure it’s really done?",cancellation,60
+"I was promised a lower rate, but my latest invoice doesn’t reflect that. What happened?",billing,87
+The notification feature isn't alerting me like it's supposed to.,technical,65
+Is there a way to monitor my API usage and get notified when I approach the limit?,api,82
+Is there a way to view detailed charges for the services I used?,billing,64
+This experience is beyond frustrating; I really need someone to assist me properly.,complaint,83
+What's the process for upgrading my subscription? I want to make sure I get everything I need.,upgrade,94
+I need to cancel my subscription today. It's just not working out for me.,cancellation,73
+It seems like nobody actually wants to help me; I'm incredibly frustrated.,complaint,74
+Can you clarify the difference between GET and POST methods in your API?,api,72
+Can you confirm that my subscription will be canceled?,cancellation,54
+The data sync process is taking forever. It seems stuck.,technical,56
+"I received a notification about an upcoming charge, but I'm unsure what it's for.",billing,81
+Can someone explain how to set up rate limiting for my application? I want to avoid getting throttled.,api,102
+I didn't expect my subscription to cost this much. Can you explain the charges?,billing,79
+I’m really interested in the features that come with the Business plan. Can you tell me more?,upgrade,93
+"I was told my subscription would be $10 a month, but I see a higher amount on my bill. What's going on?",billing,103
+The upload progress bar gets stuck halfway and never completes.,technical,63
+I'm having trouble with the callback URL for my webhooks; it's not working!,api,75
+I don’t appreciate being brushed off when I have concerns.,complaint,58
+"I want to downgrade my plan, but I’m not sure how it’ll affect my saved data.",upgrade,77
+I expected better from your company; this is beyond frustrating.,complaint,64
+I’ve decided to cancel my service for now. Can you confirm it’s done?,cancellation,69
+"The latest update has made everything super slow, it's frustrating.",technical,67
+What’s the best way to handle rate limit errors in my application?,api,66
+I can't figure out how to use the SDK with my existing project. Any tips?,api,73
+My files are not syncing properly between devices; what should I do?,technical,68
+"I paid my bill last month, but I received another invoice. Why am I getting charged again?",billing,90
+Why am I being billed for two different subscriptions? I only signed up for one.,billing,80
+My last bill was way higher than usual. What happened?,billing,54
+"My payment didn’t go through, but I still see a pending charge. What does that mean?",billing,84
+"I hoped for better service, but this has been a nightmare.",complaint,58
+I don’t understand why I’m being charged a late fee. I always pay on time!,billing,74
+"I was hoping for a resolution, but I'm just left waiting and frustrated.",complaint,72
+I want to switch from my current plan to the top-tier option. What should I do?,upgrade,79
+What kind of support do I get with each subscription tier?,upgrade,58
+"After all this time, I’m beyond frustrated with your lack of communication.",complaint,75
+The colors in the app are all messed up. Is there a known issue?,technical,64
+I keep getting an error message when attempting to use the chat feature.,technical,72
+"Suddenly, the audio feature has stopped working in the app. What happened?",technical,74
+How do I refresh my API token after it expires?,api,47
+I am not interested in renewing my subscription next month.,cancellation,59
+Is there a sandbox environment I can use to test API calls without affecting production?,api,88
+"Honestly, your service has been a massive disappointment.",complaint,57
+Is there a way to get a copy of my past invoices? I need them for my records.,billing,77
+Could you tell me what additional benefits I would get if I upgraded to the Gold plan?,upgrade,86
+The interface seems to be unresponsive. It takes forever to load any page.,technical,74
+"I tried to process a refund for my last payment, but it hasn’t gone through. Can you check on that?",billing,99
+I'm encountering a persistent error code 403 whenever I access my profile.,technical,74
+Can I dispute a charge I see on my credit card? It’s for something I didn’t purchase.,billing,85
+Can you guide me on how to cancel my subscription?,cancellation,50
+Can you help me with the endpoint for user authentication?,api,58
+I'm really unhappy with the way my issue has been handled. It's ridiculous.,complaint,75
+I’m having trouble authenticating via API. Are there any troubleshooting steps?,api,79
+"Your team is unresponsive, and it’s making me reconsider my loyalty to your brand.",complaint,82
+"I didn't expect to be treated like this as a paying customer, it's upsetting.",complaint,77
+What’s the process for downgrading my current plan?,upgrade,51
+Is there a way to lower my monthly bill? I'm finding it a bit too high.,billing,71
+I noticed an extra charge on my credit card this month. Can you help me figure out what that's for?,billing,99
+"I attempted to update the software, but I keep getting a pop-up saying the update failed.",technical,89
+What’s the best way to handle API authentication for mobile apps?,api,65
+I’ve been getting inconsistent data from the API lately. Is there an issue on your end?,api,87
+Could you please help me with the process to terminate my subscription?,cancellation,71
+"I'm not interested in continuing my subscription, please cancel it.",cancellation,67
+Please make sure my plan doesn't renew next billing cycle.,cancellation,58
+I don't understand why it takes so long to get help; this is ridiculous.,complaint,72
+What happens to my existing data if I upgrade my plan?,upgrade,54
+Can you provide an example of how to use the API in Python?,api,59
+I’m really unhappy with this service. I want to cancel it.,cancellation,58
+I expect a lot more from a brand like yours. This is unacceptable.,complaint,66
+How can I cancel my service? I don't need it anymore.,cancellation,53
+It's unacceptable how poorly I've been treated as a customer.,complaint,61
+Are there any best practices for managing rate limits effectively?,api,66
+I would like to unsubscribe from your service effective immediately.,cancellation,68
+Can you help me figure out why my API requests are timing out?,api,62
+The upload feature just doesn't seem to work for me!,technical,52
+Can you help me understand why my last payment didn’t go through?,billing,65
+I've been charged for something I didn't purchase. Can you help me sort this out?,billing,81
+Could you explain why I was charged more than usual this month?,billing,63
+This has been the worst experience I've ever had; I'm seriously disappointed.,complaint,77
+I want to upgrade but I'm worried about the costs—what are my options?,upgrade,70
+When will the refund for my canceled service be processed?,billing,58
+"This service isn't working for me, so I want to cancel my subscription.",cancellation,71
+Can you tell me about the recent price hike? It caught me off guard.,billing,68
+My dashboard is stuck on loading; I've tried refreshing multiple times.,technical,71
+I don’t understand why the system is so laggy today. It’s unbearable!,technical,69
+How quick is the process to switch from my current plan to an upgraded one?,upgrade,75
+I just received a late fee for a payment I made on time. Can you fix this?,billing,74
+Why was I billed twice for the same service this month? That doesn’t seem right.,billing,80
+Can I get a copy of my previous invoices? I need them for my records.,billing,69
+I need clarification on a charge I don’t recognize on my account. Can you assist?,billing,81
+The app is so slow today—it takes forever to open any file.,technical,59
+I'm canceling my account. I've decided to go in a different direction.,cancellation,70
+"Honestly, I'm really disappointed with the way my concerns have been handled.",complaint,77
+Could you provide an example of how to use the SDK for connecting to the API?,api,77
+I have a question about the taxes included in my invoice. Are they correct?,billing,75
+What are the steps to downgrade my account? Is it easy to do?,upgrade,61
+"I've been treated poorly by your team, and I'm not happy about it.",complaint,66
+Can you give me more info about the different SDKs available for your API?,api,74
+I’m officially requesting to cancel my membership effective immediately.,cancellation,72
+I need to know if your API supports batch processing for large datasets.,api,72
+I want to make sure my account is canceled before the next billing cycle.,cancellation,73
+The app won’t let me log in with my Google account anymore.,technical,59
+I want to dispute a charge on my account from last month. Who should I talk to?,billing,79
+I'm confused about how to handle errors returned by the API. Can you help?,api,74
+I feel like I need the extra features of the Pro plan; how can I upgrade quickly?,upgrade,81
+The lack of communication is driving me crazy.,complaint,46
+"I've tried reaching out multiple times, but nobody seems to care.",complaint,65
+"I'm getting a 401 error when trying to make API requests, any ideas?",api,68
+I want to make sure I’m not being overcharged for my current subscription.,billing,74
+Is there a sandbox environment for testing API calls before going live?,api,71
+Can you provide the exact due date for my next payment? I want to avoid any late fees.,billing,86
+I expected better from a company like yours.,complaint,44
+"I reached out earlier, but the chat feature is still not functioning properly for me.",technical,85
+Can you confirm that my subscription will be canceled immediately?,cancellation,66
+"Whenever I export my data, it fails without any explanation. Can you fix this?",technical,78
+"Why does the search function return no results, even for entries that I know exist?",technical,83
+Can I get a list of premium features before I decide to upgrade?,upgrade,64
+I'm trying to figure out why my bill is due earlier than expected. Can you assist?,billing,82
+I can't believe how unhelpful your representatives have been.,complaint,61
+"Hi, I'm currently on the Free plan and I'm interested in upgrading. What are my options?",upgrade,88
+What are the best practices for handling API requests to avoid hitting the rate limit?,api,86
+I want to know what perks come with the ultimate plan.,upgrade,54
+The app keeps freezing whenever I try to upload a photo.,technical,56
+I expected much better; this experience is unacceptable.,complaint,56
+Could you please break down the charges on my latest invoice? I'm a bit confused.,billing,81
+I just realized I don’t want this subscription any longer. Just cancel it.,cancellation,74
+My billing statement is missing some transactions. How can I retrieve them?,billing,75
+I just realized I’m being charged again. Can you cancel that?,cancellation,61
+I thought switching to your service would be smoother; I was wrong.,complaint,67
+I didn't receive a receipt for my last payment. Can you send it to me?,billing,70
+I’m encountering random crashes while using the chat feature—it’s really disruptive.,technical,84
+Can I downgrade my subscription without a penalty?,upgrade,50
+What's the maximum size for a payload in your API?,api,50
+"I'd like to cancel my membership, please.",cancellation,41
+I'm really frustrated with the service; please cancel my subscription.,cancellation,70
+I’m no longer interested in my subscription. Please cancel it for me.,cancellation,69
+I'm confused about the response structure of the API. Can you help me with that?,api,80
+Can you explain how my monthly fee is calculated? It seems higher than I recall.,billing,80
+I just want to know if there are any additional fees when I upgrade my plan.,upgrade,76
+What's the best way to upgrade my plan without losing any data?,upgrade,63
+I’m frustrated because my API calls are timing out. Is there a server issue?,api,76
+I need some guidance on how to set up API authentication with JWT.,api,66
+I just got billed for a service I thought I canceled. Can you check that for me?,billing,80
+It's outrageous how long it takes to get any help at all!,complaint,57
+Why is my current plan limiting my access to some features?,upgrade,59
+"I tried to pay my bill, but the transaction didn't go through. Can you help?",billing,76
+I’m frustrated because I can't find how to upgrade—can you help me out?,upgrade,71
+I noticed an extra fee on my bill. Can you explain what that is?,billing,64
+"Honestly, I’m feeling ignored here; it’s not a good feeling.",complaint,60
+The notification feature doesn't seem to be working; I'm not getting any alerts.,technical,80
+I really wish I could speak to someone who cares; this is just awful.,complaint,69
+Is it possible to increase the rate limit for my account?,api,57
+I’m really frustrated that I can’t find where to downgrade my subscription. Help!,upgrade,81
+The notifications are delayed by hours. This is really inconvenient!,technical,68
+How do I know if I’ve hit my rate limit for the API?,api,52
+Could you explain the different fees on my latest bill? They seem unusually high.,billing,81
+How can I get my account deactivated? I’m not using it anymore.,cancellation,63
+"I really wanted to like your service, but this is just too much for me.",complaint,71
+"Every time I reach out, I get more and more disappointed.",complaint,57
+What's the difference between the monthly and annual pricing for an upgrade?,upgrade,76
+Can you cancel my membership? It's not what I expected.,cancellation,55
+Your latest update caused the calendar feature to stop responding.,technical,66
+I was expecting a lower amount on my bill. Can you check if there's been a mistake?,billing,83
+How often can I call the API with the plan I'm on? I need to know to avoid hitting limits.,api,90
+I’m concerned about the recurring charge I’m seeing; can you explain?,billing,69
+The video playback is really choppy; it's unwatchable.,technical,54
+I can't figure out how to paginate through the results. Any tips?,api,65
+"I'm trying to access your API documentation, but the link seems broken. Can you help?",api,85
+The drag-and-drop feature isn’t responsive at all. It’s really annoying!,technical,72
+I’ve been charged for a service I thought was free. Can you explain this?,billing,73
+I'm really confused about the API versioning. How do I know which version I’m using?,api,84
+Please ensure my account is canceled; I've decided to move on to other options.,cancellation,79
+My screen went black when I tried to open the app. What should I do?,technical,68
+What are the maximum requests I can make per minute on the basic plan?,api,70
+I noticed that some images are not loading on the site at all.,technical,62
+Is it possible to switch my plan to the annual option?,upgrade,54
+My API calls have suddenly stopped working after the last update. What changed?,api,79
+I want to ensure my account isn't renewed next month.,cancellation,53
+"Every time I try to sign out, the app freezes and crashes. What gives?",technical,70
+Why did I receive two separate charges for the same service?,billing,60
+Why was I charged a fee I wasn't informed about? I need an explanation.,billing,71
+Could you let me know how often the rate limits are reset for my account type?,api,78
+Can I get a clarification on what this extra fee is for on my bill?,billing,67
+Can you provide me with the correct URL for the user data endpoint?,api,67
+"Every time I try to print a document, the application crashes. This is getting ridiculous!",technical,90
+There’s a discrepancy in the amount I paid and what’s reflected in my account. Can you help?,billing,92
+Why was I billed for a service I didn't subscribe to? This feels unfair.,billing,72
+Is there a way to get a refund for an overpayment from last month?,billing,66
+My credit card was charged after I canceled my subscription. What happened?,billing,75
+I get stuck in a loading loop when trying to navigate between pages.,technical,68
+How do I know if I should upgrade? What are the main advantages?,upgrade,64
+I noticed that the app freezes when I navigate to the profile section. Can you look into it?,technical,92
+Can you let me know how to cancel my account? I'm done with it.,cancellation,63
+I’ve decided to cancel. It’s just not fitting into my plans anymore.,cancellation,68
+I've reached out multiple times and still no resolution. What's going on?,complaint,73
+Is there an option to switch from the Standard plan to the Premium one?,upgrade,71
+What’s the process for switching my plan? I’d like to start using those premium features today!,upgrade,95
+I've had such a disappointing experience with your support team.,complaint,64
+I would appreciate it if you could cancel my plan immediately.,cancellation,62
+Can you help me wrap up my account and cancel it today?,cancellation,55
+I need clarification on the endpoints available for retrieving user data. Can you provide more details?,api,103
+"Hey, I heard about some special features in the Enterprise plan. Can you tell me more?",upgrade,86
+The update you pushed has caused my app to be super slow. What gives?,technical,69
+"I've configured my webhook settings, but I’m not receiving any events. What should I check?",api,91
+How do I handle pagination when retrieving a list of items from the API?,api,72
+I can't believe how long it's taken to get any help.,complaint,52
+Is there any way to lower my current billing amount? It’s a bit too high for me right now.,billing,90
+Can you help me understand the differences between my current plan and the Pro plan?,upgrade,84
+The app crashes every time I try to access my profile.,technical,54
+"I feel like I'm just another number to you, not a valued customer.",complaint,66
+I thought my subscription cost was fixed. Why did it go up?,billing,59
+Can you help me? The settings page won't load at all.,technical,53
+Your support system seems broken; it's not working for me at all.,complaint,65
+I’ve noticed a discrepancy in my billing history. Can we go over it together?,billing,77
+I honestly don’t know how you stay in business with this level of service.,complaint,74
+"I've been trying to reset my password, but the link is broken.",technical,62
+Can you clarify what the response time is for the different API endpoints?,api,74
+When will I start receiving my discount on my subscription? I haven’t seen it yet.,billing,82
+Can someone explain the differences in features between the Basic and Standard plans?,upgrade,85
+"I've been left hanging for days, and it's infuriating.",complaint,54
+"If I want to downgrade, are there any penalties or fees?",upgrade,56
+What are the requirements to upgrade to a higher tier?,upgrade,54
+Is there a way to test the API without hitting my rate limit? I'm worried about my usage.,api,89
+"I won’t be needing this anymore. Cancel my subscription, please.",cancellation,64
+How do I find the option to change my subscription on the app?,upgrade,62
+"I need clarification on a charge from my last invoice, can someone explain it to me?",billing,84
+My requests to the API are timing out. Is there anything I should check?,api,72
+"Honestly, I'm really fed up with how I've been treated by your team.",complaint,68
+"I thought I was signing up for good service, but it's anything but that.",complaint,72
+Can you please close my account? I won't be using it.,cancellation,53
+Can I switch back to my old plan if I don’t like the upgrade?,upgrade,61
+Are there any additional charges if I upgrade my plan in the middle of the billing cycle?,upgrade,89
+I want to reduce my plan features for a while. What are my options for downgrading?,upgrade,83
+Can you please help me to end my subscription?,cancellation,46
+What happens to my current data if I downgrade my subscription?,upgrade,63
+Why is the video player not functioning? It won’t load any of my content!,technical,73
+"I tried to reset my password, but the site keeps saying there's an error.",technical,73
+I’ve decided to cancel. Don't charge me anymore.,cancellation,48
+"This is ridiculous! The payment feature won't process my card, and I've tried three times!",technical,90
+"I thought my subscription was free for the first month, but I see a charge. What's going on?",billing,92
+I’d like to understand the charges for this invoice better. It seems confusing.,billing,79
+I need help canceling my subscription because I'm not satisfied.,cancellation,64
+I'm just hoping someone will finally pay attention to my complaint.,complaint,67
+I just want someone to take my complaint seriously; is that too much to ask?,complaint,76
+Can you tell me how to move from the Basic plan to Gold?,upgrade,56
+My patience is running thin. I need better service than this!,complaint,61
+I keep getting kicked out of the system every five minutes; it's really disruptive.,technical,83
+I’m really unhappy with how my complaint has been handled so far.,complaint,65
+I’d like to explore the features of the Business plan; can you help me with that?,upgrade,81
+"My billing seems off, and I want to make sure I'm not being overcharged.",billing,72
+How do I cancel my account online? I’m ready to be done with it.,cancellation,64
+Can you explain how the rate limiting works for the Pro plan? I'm trying to optimize my calls.,api,94
+Can you let me know how to cancel my subscription?,cancellation,50
+I'm having issues with the search function; it doesn’t return any results.,technical,74
+I need assistance resolving a billing dispute I have with my last payment.,billing,74
+I can't believe how slow your service is; it's unacceptable.,complaint,60
+Can you look into why the video streaming keeps buffering?,technical,58
+The notifications are not appearing at all; I’ve checked my settings.,technical,69
+"I keep getting a 401 error when trying to access certain API endpoints, what's wrong?",api,85
+Please end my membership today; I’m not interested anymore.,cancellation,59
+The mobile version of your site keeps crashing when I try to log in. Any fixes?,technical,79
+I want to switch to an annual plan for better savings. What do I need to do?,upgrade,76
+I waited over an hour for a chat and got no useful information; I'm really upset.,complaint,81
+Is it possible to temporarily downgrade and then upgrade again later?,upgrade,69
+I’m getting random error messages popping up when I’m navigating the site.,technical,74
+I really hope this isn't the norm for your company because this is disheartening.,complaint,81
+I’m done with my subscription; please confirm my cancellation.,cancellation,62
+Is there any way to batch requests to your API? It would really help reduce the number of calls.,api,96
+"The analytics chart isn't displaying any data, and it's crucial for my work.",technical,76
+"Hey, I think I was billed incorrectly this month. Can you look into it?",billing,71
+I’m having trouble understanding the payments on my subscription. Can someone explain?,billing,86
+"Could I upgrade my plan effective immediately, or is there a waiting period?",upgrade,76
+I’m getting a weird glitch when I try to view my dashboard. It’s really annoying.,technical,81
+I'd like to cancel my plan today. Thanks!,cancellation,41
+"This isn't working out for me, so please cancel my subscription.",cancellation,64
+"I was promised support, and I've received nothing. Very disappointing!",complaint,70
+Why am I being charged for a service I didn’t use?,billing,50
+"The app crashes every time I try to upload a file, which is really frustrating.",technical,79
+My game keeps crashing right before I reach a new level.,technical,56
+Can you clarify what I get with the Gold plan over my current plan?,upgrade,67
+"I want to end my subscription, and I want to do it now.",cancellation,55
+I need help with the OAuth flow; the current steps just aren’t working for me.,api,78
+I've tried reaching out multiple times and it's like I'm being ignored. This is unacceptable!,complaint,93
+"I don’t want to continue my account beyond this month, please cancel it.",cancellation,72
+Is there a way to get a refund if I upgrade and then decide to downgrade again?,upgrade,79
+"My account shows an overdue balance, but I paid my bill last week. What’s the issue?",billing,84
+Is there a way to downgrade my current plan without losing my data?,upgrade,67
+How can I make sure my account doesn't renew next month?,cancellation,56
+Is there a way to increase the rate limit for our integration?,api,62
+I'm disappointed; I thought this company valued its customers.,complaint,62
+I need help with my billing statement; there are charges for services I didn't sign up for!,billing,91
+I've decided to end my subscription effective immediately.,cancellation,58
+My invoice is showing a service that I haven’t used in months. Can you check that for me?,billing,89
+"I've had enough, please terminate my account immediately.",cancellation,57
+"Hey, can I switch my billing cycle from monthly to yearly? What’s the process?",upgrade,78
+Can you tell me if there are any hidden fees I should be aware of?,billing,66
+I keep getting transferred to different representatives without any resolution.,complaint,79
+I'm really frustrated because the website is super laggy today.,technical,63
+What are the premium features that come with the upgraded subscription?,upgrade,71
+I'd like to downgrade my subscription. What's the process?,upgrade,58
+I’m confused about the versioning of your API. Are there breaking changes I should be aware of?,api,95
+The video player isn’t loading for me; I’ve cleared my cache and everything.,technical,76
+"I expected better from your company, but this experience has been disappointing.",complaint,80
+"I've tried being patient, but the lack of support is beyond frustrating now.",complaint,76
+How do I go about upgrading to the Family plan? I need it for additional users.,upgrade,79
+Are there any restrictions around the types of data I can send through your API?,api,80
+Are there any specific tools you'd recommend for testing API endpoints?,api,71
+I can’t even get past the loading screen. Help me fix this!,technical,59
+I feel like I've been ignored; can somebody please help me?,complaint,59
+I was thinking of changing my subscription plan—what are my options?,upgrade,68
+I'm getting an error message when I attempt to connect with my account. It says 'Invalid credentials'.,technical,102
+I want to ensure that my payment went through correctly; can you confirm that for me?,billing,85
+Why is there an extra fee on my bill this month? It wasn’t there last time.,billing,75
+I can't seem to get my API key to authenticate properly; it's returning a 401 error. What could be wrong?,api,105
+Can you give me more information on how monthly subscriptions are billed?,billing,73
+I just want to make sure I’m not locked in before downgrading. Can you clarify?,upgrade,79
+I want to stop all charges and cancel my subscription.,cancellation,54
+Can I trial the upgraded features before committing to a new plan?,upgrade,66
+I need to know when my next payment is due. Can you check that for me?,billing,70
+"How often do you update your API, and how will I be notified of changes?",api,72
+"If I upgrade, will I lose any of my current features?",upgrade,53
+I need help understanding the charges for my last invoice. It’s quite confusing.,billing,80
+"Every time I contact support, it's like I'm talking to a wall.",complaint,62
+I want to stop my membership effective immediately.,cancellation,51
+What’s the policy on refunds if I find a charge I don’t recognize?,billing,66
+Can you explain why there's a late fee on my account?,billing,53
+It’s extremely disappointing to see such low-quality support.,complaint,61
+I receive a 'Not Found' error when I try to access certain endpoints. Why is that?,api,82
+"I expected more from a company of your reputation, to be honest.",complaint,64
+This feature is always lagging. I can't even complete a task without waiting.,technical,77
+Are there logs available for my API calls? I need to debug an issue.,api,68
+I need help with a specific query. Can you provide an example of how to fetch data using filters?,api,97
+I received a pop-up saying there's a problem with the connection. What do I do?,technical,79
+The system just shut down while I was in the middle of editing. Super frustrating!,technical,82
+I'm really frustrated; the notifications are not coming through.,technical,64
+"Hey, what's the maximum number of requests I can make per minute?",api,65
+I want to stop my subscription effective immediately.,cancellation,53
+"This service isn’t working for me, so I want to cancel.",cancellation,55
+Please make sure my account is canceled before the next billing cycle.,cancellation,70
+Why is it so hard to get a straight answer from anyone?,complaint,55
+I’m a little frustrated with my current plan. How can I easily switch to a better one?,upgrade,86
+I’ve been trying to cancel my account but need assistance.,cancellation,58
+This kind of service is not what I signed up for.,complaint,49
+I’m frustrated with your service and want to cancel right away.,cancellation,63
+How often do you update the API? I want to stay aligned with any new features or changes.,api,89
+Could you explain the differences between the Basic and Pro plans?,upgrade,66
+Can you assist me in closing my account? I'm no longer interested.,cancellation,66
+"If I downgrade, will I still have access to my previous data?",upgrade,61
+"I'm having trouble finding the correct endpoint for user data, can you help?",api,76
+How do I update my payment method for my subscription? It's out of date.,billing,72
+I'm fed up with how slow your response times are; it's unacceptable.,complaint,68
+Can you assist me in switching my subscription from monthly to yearly?,upgrade,70
+I'm having trouble with the search feature; it just doesn't return any results.,technical,79
+"I've reached out multiple times and still haven't heard back, this is so frustrating!",complaint,85
+I accidentally paid my bill twice. Can I get a refund for one of those charges?,billing,79
+I can’t access my settings; it just spins endlessly.,technical,52
+Why did I receive a different invoice amount than what I was expecting from my last payment?,billing,92
+This isn't working for me; I need to cancel my subscription.,cancellation,60
+Can you tell me how I can move to the Premium plan?,upgrade,51
+"What is the expected latency for requests to your API, and how can I optimize my calls?",api,87
+"Do I have to cancel my current plan to upgrade, or is there a simpler way?",upgrade,74
+I'd like to know the steps to take if I want to go from Pro to Enterprise.,upgrade,74
+Please proceed with canceling my subscription; I'm not satisfied.,cancellation,65
+Can you send me a detailed invoice? I can’t make sense of what I’ve been charged.,billing,81
+I need support regarding my billing history—it seems inconsistent. Can you investigate?,billing,87
+The price listed on your website differs from what I was charged. What’s going on?,billing,82
+I feel completely ignored; I've reached out multiple times with no response.,complaint,76
+Is there a way to check how many requests I've made this month on the API?,api,74
+Communication has been so poor; it’s like my messages go into a black hole.,complaint,75
+I keep getting a missing parameter error. Can you clarify what parameters are required for this endpoint?,api,105
+How long does an upgrade process usually take to reflect in my account?,upgrade,71
+The audio feature has stopped working altogether. I can’t hear anything!,technical,72
+Are there any known issues with the latest API version?,api,55
+"I tried to generate a report, but it says there’s an internal error.",technical,68
+How do I handle errors returned by the API effectively?,api,55
+I feel like I’m wasting money and want to cancel.,cancellation,49
+I feel like I'm wasting my time trying to get help from your team.,complaint,66
+"I've had enough; I've been patient, but this is ridiculous.",complaint,59
+Can you verify when my last payment was processed?,billing,50
+"I've been a customer for years, but the quality of service has really gone downhill lately.",complaint,91
+"I'm no longer interested in this service, so I want to cancel.",cancellation,62
+I want to downgrade my plan. Will I lose any features I currently have?,upgrade,71
+I just want to know what’s included in the premium features before I make any changes.,upgrade,86
+I want to move from my current plan to a yearly subscription. How do I do that?,upgrade,79
+"I just want to confirm, can I downgrade anytime without losing my subscription benefits?",upgrade,88
+"I thought your company valued customers, but this experience has proven otherwise.",complaint,82
+The video player isn’t working; it just shows a black screen.,technical,61
+What’s the process to switch from my basic plan to a pro plan?,upgrade,62
+Is it possible to switch from the Basic plan to the Plus plan?,upgrade,62
+How do I reset my API key? I think it may have been compromised.,api,64
+"I don't want to be charged anymore, so please cancel my plan.",cancellation,61
+I would like to get my account closed as soon as possible.,cancellation,58
+I was charged for two months of service but I only signed up for one. What's going on?,billing,86
+I can't even get a simple question answered. This is so annoying!,complaint,65
+Could you give me more details about the features on the Pro plan?,upgrade,66
+"Every time I try to generate a report, I get a blank page instead. What's going on?",technical,83
+Can you explain why there's an extra fee on my latest bill? It's not something I'm familiar with.,billing,97
+I’m ready to cancel my account. What do I need to do?,cancellation,53
+I've been left waiting for far too long. This is not okay.,complaint,58
+I accidentally paid the wrong amount. How can I correct that?,billing,61
+"I've been a loyal customer, but this experience is making me question that.",complaint,75
+I expected better service from your company; I'm really let down.,complaint,65
+The button to submit my form isn't working; I've clicked it multiple times.,technical,75
+I can't believe how long it's taking to get a response from your team.,complaint,70
+Can you explain why my subscription is costing more this month? I thought it was locked in.,billing,91
+"I feel completely ignored, this is not how you treat customers.",complaint,63
+I'm confused about the parameter formats required for the API calls. Can you provide an example?,api,96
+How can I dispute a charge I don’t agree with? There’s no explanation on my invoice.,billing,84
+I’d like to dispute a charge on my invoice. What steps do I need to take?,billing,73
+Can someone assist me with my upgrade to the Family plan this week?,upgrade,67
+I've never had a company ignore me like this before.,complaint,52
+I want to switch to the highest tier plan. Can you walk me through that?,upgrade,72
+I need help understanding what the upgrade options are for my account.,upgrade,70
+"I don't want to be billed again, so please cancel my service.",cancellation,61
+"I was in the middle of a task, and the app crashed without saving anything!",technical,75
+I'm starting to lose my patience with how slow your support is responding to queries.,complaint,85
+What are the benefits of moving to the Pro version?,upgrade,51
+Please remove me from your service; I no longer need it.,cancellation,56
+There's a glitch in the app that makes the buttons disappear occasionally.,technical,74
+Can you explain how the billing for my last purchase works? I’m a bit lost.,billing,75
+I can’t access the settings page; it just keeps loading.,technical,56
+Can you explain how I can use your API to fetch user transaction history?,api,73
+"Your service has been a letdown, I can't believe it.",complaint,52
+My invoice has an unexpected charge; can you provide more details on that?,billing,74
+"I’ve had multiple interactions, and none of them have been helpful.",complaint,67
+I was expecting a discount on my renewal. Can you check if it was applied?,billing,74
+"I feel completely ignored, despite my attempts to reach out.",complaint,60
+It's really frustrating that the app crashes during high-traffic times. Can you fix this?,technical,89
+I just want to know why the app keeps giving me a black screen.,technical,63
+"Every time I try to get in touch, it's like I'm talking to a wall. This is infuriating.",complaint,87
+I am extremely disappointed with how I've been treated.,complaint,55
+"I tried to understand the pricing tiers, but got lost. Can you clarify what's on my bill?",billing,89
+It's really frustrating that the export function is just completely unresponsive right now.,technical,91
+The performance is so slow that I can't even get my work done.,technical,62
+"I'm trying to integrate with your API in Python, but I'm not sure how to start.",api,79
+Can you provide examples of common use cases for your API?,api,58
+Can I get a receipt for my last payment? I need it for my records.,billing,66
+I’d like to switch to the annual plan. How do I do that?,upgrade,56
+There’s a persistent error message every time I try to submit a form.,technical,69
+I don’t want to continue with my subscription anymore. Can you cancel it?,cancellation,73
+Can you confirm that my subscription will be cancelled?,cancellation,55
+I feel like I’m talking to a wall every time I reach out for help.,complaint,66
+"I would like to upgrade, but I've also got some questions about billing. Can you assist me?",upgrade,91
+I’m getting strange error messages when trying to update my profile.,technical,68
+My dashboard isn't loading at all. I've tried refreshing multiple times.,technical,72
+How can I find out about the additional features if I upgrade to the Business plan?,upgrade,83
+What can you tell me about the features available with a premium upgrade?,upgrade,73
+I can't believe how long it's taken for someone to help me; this is getting ridiculous.,complaint,87
+"I’m using your API in a mobile app, but I’m hitting too many rate limits. Any suggestions?",api,90
+Can you tell me what the differences are between the Free and Premium versions?,upgrade,79
+Can you please help me terminate my account?,cancellation,44
+I ran into a weird bug where the interface rearranges itself randomly. Please fix this!,technical,87
+"I’ve made my decision to cancel my subscription, thank you for understanding.",cancellation,77
+I need to change my subscription to the Pro plan. What’s the process?,upgrade,69
+It’s really frustrating that the app doesn't sync with my calendar anymore.,technical,75
+"I thought I was following all the authentication steps, but I'm still getting an invalid token error.",api,101
+Is there a way to monitor my API usage in real-time?,api,52
+"I want to upgrade my account, but is there a contract involved?",upgrade,63
+What's the best way to handle errors returned from the API? I'm not sure how to parse them.,api,91
+I want to make sure I won’t be charged next month—please cancel.,cancellation,64
+The delays and lack of support are extremely irritating.,complaint,56
+What steps do I need to take to change my current plan to annual billing?,upgrade,73
+Can you clarify how to set up webhooks for my application? I'm getting confused.,api,80
+I've never felt so unheard and unappreciated; this isn’t right.,complaint,63
+I've never felt more frustrated. I just want a simple answer!,complaint,61
+I think I was billed for a service I didn't use. Can you look into that for me?,billing,79
+I don't recognize several charges from last month. Could you help clarify them for me?,billing,86
+"I’m feeling overwhelmed with the expenses, so please cancel everything.",cancellation,71
+I can't find the information I need on the endpoints. Can you point me in the right direction?,api,94
+I keep getting an invalid signature error when calling the API. What could be wrong?,api,84
+I don't understand why my credit card was charged this month when I thought my subscription was paused.,billing,103
+"I’ve been thinking about downgrading, but I want to be sure what I’ll miss out on.",upgrade,82
+I don't think this service is for me. Please terminate my account.,cancellation,66
+I have no words for how terrible this experience has been.,complaint,58
+Why doesn't the save option work when I'm drafting a message?,technical,61
+"Honestly, I can't believe how long it's taken to get a response. This is unacceptable.",complaint,86
+I'm not sure which endpoint I should use for retrieving user data. Can you point me in the right direction?,api,107
+Can you guide me on how to cancel my subscription? I’d appreciate it.,cancellation,69
+I just wanted to report that the user interface is behaving strangely; buttons are unresponsive.,technical,96
+I’m having issues with the app freezing every time I try to run a report.,technical,73
+Can you tell me how I can access premium features? Is an upgrade required?,upgrade,74
+Can I get a list of all the benefits that come with the Premium plan?,upgrade,69
+I just want to understand why this is happening; the service has been awful.,complaint,76
+I can't understand why no one is helping me. This is infuriating!,complaint,65
+Can you assist me in canceling my service? I don't need it anymore.,cancellation,67
+Can you explain how the Enterprise plan works? I'm really interested!,upgrade,69
+Can you please get someone to address my concerns properly?,complaint,59
+I'm having trouble getting a response from the API. Can you help?,api,65
+Can someone explain why my reports are not generating? I'm stuck here.,technical,70
+I regret to inform you that I need to cancel my account.,cancellation,56
+I set up my webhook but it's not receiving any events. Any suggestions?,api,71
+I'm running into a 403 error. What does that mean for my API calls?,api,67
+I'd love to learn more about the Enterprise plan—what makes it different?,upgrade,73
+"I don’t want to be charged for another month, so please stop my subscription.",cancellation,77
+The widget on my homepage isn’t displaying any data. It’s just blank.,technical,69
+"I tried to make a payment, but it didn’t go through. What's going on?",billing,69
+"I'm getting an authorization error, but I double-checked my credentials. What gives?",api,84
+I want to switch to a family plan. What are the options?,upgrade,56
+I’m not receiving the expected response format from the API. What could be going wrong?,api,87
+Is there a way to switch from the Standard plan to the Pro plan mid-billing cycle?,upgrade,82
+"Every time I contact support, I leave more frustrated than before.",complaint,66
+"The documentation mentions pagination, but I have no idea how to implement it. Help!",api,84
+There's an issue with the color settings; they keep resetting to default.,technical,73
+I can’t believe how long I’ve been waiting for assistance. This is terrible service.,complaint,84
+It seems like the chat feature isn’t working properly; messages are getting delayed.,technical,84
+The SDK is giving me a lot of warnings; are they normal or should I be worried?,api,79
+I’ve lost data because the app didn’t save my recent changes. This is unacceptable!,technical,83
+I need to know if there are any additional charges I should be aware of on my bill.,billing,83
+I can't believe how long I have to wait for a simple answer; this is unacceptable.,complaint,82
+I can't believe how slow your response time is.,complaint,47
+The data sync feature isn’t functioning; I noticed my files aren’t up to date across devices.,technical,93
+I want to discontinue my service and cancel everything.,cancellation,55
+My invoice is missing some details; how can I get that fixed?,billing,61
+Please go ahead and deactivate my account.,cancellation,42
+"I never thought I'd say this, but I'm seriously regretting my choice to use your service.",complaint,89
+I’d like to explore my options for an upgrade—who can I contact for that?,upgrade,73
+"I’d like to upgrade my plan, but I need to keep my current users. Is that possible?",upgrade,83
+"I'm really frustrated. The notifications won't turn off, no matter what I do.",technical,77
+I'm looking for examples of how to integrate your API with a React application.,api,79
+Can you clarify if there's a limit on how many requests I can make in a minute?,api,79
+The lack of response is really unacceptable at this point.,complaint,58
+Sometimes my webhooks come with a delay. Is that normal?,api,56
+"I just received my invoice, but it doesn’t match what I expected. Can you explain?",billing,82
+"I’m not receiving any alerts from the system, even though they're enabled.",technical,74
+The search function isn't working for me; it just returns an empty result.,technical,74
+I would like to cancel my membership immediately.,cancellation,49
+I’ve heard great things about the Pro plan. How can I make that change?,upgrade,71
+"I just tried exporting my data, and it says there’s a processing error. What’s going on?",technical,88
+I keep getting a 401 error when I try to access the endpoint. What’s going on?,api,78
+"I requested a refund last week, but I haven’t seen it yet. What’s the status?",billing,77
+I want to discontinue my service; I find it unnecessary now.,cancellation,60
+Please address the constant pop-up errors. It’s driving me nuts!,technical,64
+I received a network error when trying to save my changes. What can I do?,technical,73
+Can you explain the different charges on my invoice? I’m a little lost.,billing,71
+The lack of communication from your team is incredibly frustrating.,complaint,67
+My API key just stopped working out of nowhere. Any reason you can think of?,api,76
+"Honestly, I expected better from a company of your reputation.",complaint,62
+Can you let me know how to change my plan to get more storage options?,upgrade,70
+"I signed up for the introductory rate, but my latest bill is much higher. What happened?",billing,88
+"The system just crashed while I was trying to generate a report, which is really frustrating.",technical,93
+I'm trying to use the SDK but it's throwing errors. What are common troubleshooting steps?,api,90
+I don't understand why it takes so long to get a response from your team.,complaint,73
+"I thought I signed up for quality service, but I’ve received anything but.",complaint,74
+Why is getting assistance from your support team such a hassle?,complaint,63
+I need help with the authentication flow; it's been really confusing for me.,api,76
+I've been charged for a subscription I thought I canceled. Can you check this?,billing,78
+How do I stop my payments from going through?,cancellation,45
+"I'm not happy with the service, so I want to terminate my subscription.",cancellation,71
+Can you please explain why my concerns are being ignored?,complaint,57
+I'm using the wrong API endpoint and it's causing errors—how can I find the right one?,api,86
+Could you please send me a copy of my last invoice? I can’t find it.,billing,68
+"Whenever I try to authenticate, it says 'invalid credentials' even though I'm sure they're correct.",api,99
+I'm requesting to terminate my subscription effective now.,cancellation,58
+Is there a way to get a refund for a double charge on my account?,billing,65
+Can someone please explain why no one is addressing my concerns?,complaint,64
+I’d like to know what options I have if I can’t pay my bill this month.,billing,71
+Is anyone else having trouble with the payment processing? It just won’t go through.,technical,84
+I’ve changed my mind about my subscription and want to end it.,cancellation,62
+Is there an upgrade fee when I switch plans?,upgrade,44
+Is there a way to increase the rate limits for my application?,api,62
+What is the best way to log API response errors for debugging purposes?,api,71
+What format should the data be in for the API requests?,api,55
+This is just unacceptable; I've been let down too many times.,complaint,61
+Could you clarify the charges on my last invoice? They seem off.,billing,64
+The software is so sluggish today; I can barely get anything done.,technical,66
+Can you help me upgrade to the Business plan?,upgrade,45
+I keep seeing deprecation notices in the API responses. When is the old version going away?,api,91
+Please terminate my account immediately. Thank you.,cancellation,51
+I think it's best if I cancel my account. It’s just not working for me.,cancellation,71
+Why does the dashboard look all jumbled? It's hard to read anything.,technical,68
+I have encountered an unexpected error when trying to log in.,technical,61
+I can’t find the export button anywhere on the new interface. Has it been moved?,technical,80
+"My account was charged incorrectly, and I need assistance resolving this.",billing,73
+I’m looking to switch from monthly to a yearly plan for better savings. How do I go about it?,upgrade,93
+I need to integrate your API with a third-party service. Any specific requirements I should know?,api,97
+I heard about some new features with the Pro plan. How do I get those?,upgrade,70
+The video playback is laggy and buffering constantly. It's not usually like this.,technical,81
+I’m not clear on the pricing structure for my plan. Can you explain it to me?,billing,77
+I can't seem to access my account settings; it keeps saying '403 Forbidden'. What does that mean?,technical,97
+I feel like I need more features; how can I easily upgrade my plan?,upgrade,67
+I expected a lot more; this just feels like a runaround.,complaint,56
+Your support team is impossible to reach; I'm losing my patience here!,complaint,70
+What payload format does your API expect for creating new users? JSON or XML?,api,77
+I’ve been charged for a subscription I thought I canceled. Can you investigate?,billing,79
+The integration with your API is driving me nuts; can someone walk me through it?,api,81
+"I've got my API key, but I can't figure out how to authenticate. Can you help?",api,78
+Can I get a copy of my last invoice? I can't find it anywhere.,billing,62
+I’m feeling overwhelmed with my current plan. Can I downgrade and still keep essential features?,upgrade,96
+I’m really frustrated that my bill is higher than I anticipated. What’s going on?,billing,81
+Why am I seeing a recurring charge that I didn't authorize?,billing,59
+"I’m trying to integrate with your API, but I can’t seem to get the authentication to work. Help!",api,96
+The analytics page shows incorrect data; something must be wrong.,technical,65
+The response data from your API doesn't match the documentation. Is there a known issue?,api,88
+I’m planning to cancel my account before I get charged again.,cancellation,61
+Is there a way to test the API without affecting my production data?,api,68
+"I'm trying to integrate your SDK into my app, but I'm confused about the setup process.",api,87
+This is not how you should treat customers; I feel ignored.,complaint,59
+Is there a way to test premium features before I fully upgrade my plan?,upgrade,71
+I’ve decided I don’t want to continue with my plan anymore. Please cancel it.,cancellation,77
+Why is it so difficult to get basic support from your team?,complaint,59
+"My invoice doesn’t match what was quoted during signup. I’d like clarification, please.",billing,87
+"Honestly, this is the most frustrating experience I've had with customer service.",complaint,81
+I can't keep up with this anymore; please cancel my service.,cancellation,60
+"Every time I reach out, I feel like I'm talking to a brick wall.",complaint,64
+I’d like to know the exact due date for my next payment.,billing,56
+I no longer want my membership; please cancel it for me.,cancellation,56
+I'm seeing inconsistent data from the API. Is there a caching layer I should be aware of?,api,89
+I’m struggling with the authentication flow. Can you provide more details?,api,74
+Can you make sure my account is canceled? I don’t want any charges.,cancellation,67
+The latest update has made the app super slow. I can barely use it!,technical,67
+"I thought I was signing up for great service, not a headache.",complaint,61
+I’d like to terminate my subscription. What do I need to do?,cancellation,60
+My last payment didn’t go through. Can you tell me what happened?,billing,65
+Can I get help with upgrading my subscription and also modifying the payment method?,upgrade,84
+Can I switch from the annual plan back to monthly? I think I need more flexibility.,upgrade,83
+I’m interested in the extra features available in the Pro plan. Can you share those with me?,upgrade,92
+I've decided to cancel; please ensure I'm not charged again.,cancellation,60
+Can I easily switch my subscription from the Basic plan to the Pro plan?,upgrade,72
+"I didn't find the service useful, so I want to cancel.",cancellation,54
+I am considering an upgrade. Can you provide a comparison chart?,upgrade,64
+I'm unable to download the reports; it keeps giving me a download failed error.,technical,79
+I’m seeing a lot of weird icons instead of images on the dashboard.,technical,67
+"I would like to stop my auto-renewal for next month, please.",cancellation,60
+I want to switch from the Standard plan to the Premium one. Any tips on how to do it quickly?,upgrade,93
+I need to discuss my billing cycle; it doesn’t seem to align with my usage.,billing,75
+"Honestly, I've never encountered such poor support before.",complaint,58
+Can you walk me through the process of changing my subscription to a yearly plan?,upgrade,81
+I just got billed twice for my subscription. This is really frustrating!,billing,72
+I want to make sure I understand the fees for my service. Can you provide more info on what I'm being charged for?,billing,114
+I feel like I’m just another number; where’s the customer service?,complaint,66
+My last payment was deducted twice on my account. How can I get that resolved?,billing,78
+"I’ve been considering an upgrade, but I need to know if it’s worth it first.",upgrade,76
+This is the third time I've had to express my dissatisfaction.,complaint,62
+I noticed an unexpected charge on my latest statement. Can you help me figure out what it is?,billing,93
+What should I expect after I upgrade to the next plan?,upgrade,54
+"I thought I canceled my subscription, but I was still charged this month. Can you check that for me?",billing,100
+Why is everything taking forever to load? I need to access my files right away!,technical,79
+The overall experience has left a bad taste in my mouth.,complaint,56
+I’d like to know if you offer any loyalty discounts for upgrading my subscription.,upgrade,82
+"I really love your service, and I want to switch to a higher plan for more features. How do I do that?",upgrade,102
+"If I upgrade now, when will the new plan take effect?",upgrade,53
+"I don’t plan to use my account anymore, so please cancel it.",cancellation,60
+I’m frustrated because the app keeps logging me out unexpectedly.,technical,65
+My friend mentioned a discount that I didn't receive. Can you check if I qualify?,billing,81
+"The search function isn’t working at all, it just keeps loading.",technical,64
+I’m really unhappy with my current plan. Can you tell me how to downgrade it?,upgrade,77
+The API response is much slower than expected. Are there any known issues right now?,api,84
+The lack of communication from your support team is infuriating.,complaint,64
+"I made a payment last month, but it hasn't been reflected on my account yet. What’s up with that?",billing,97
+I've made my decision to cancel; let's get this done.,cancellation,53
+I need to know the endpoint for fetching user details. Where can I find that?,api,77
+Can someone please take a look at the reporting tool? It crashes constantly.,technical,76
+The performance is terrible today; it takes ages to process any command.,technical,72
+What’s the expected response time for the API? Is it consistent?,api,64
+"Every time I try to get help, it's like talking to a brick wall.",complaint,64
+Can you please process my cancellation request?,cancellation,47
+How do I handle my payment when downgrading my subscription?,upgrade,60
+Are there any limitations on the types of requests I can make in the free tier?,api,79
+I've reached out several times and received no help. What do I have to do?,complaint,74
+I want to terminate my subscription right away. Thanks!,cancellation,55
+Can you explain why there’s no response when I click on the ‘help’ button?,technical,74
+"Communication has been terrible, and I need answers now.",complaint,56
+I'm feeling a bit frustrated with my current plan. How can I upgrade to something that better fits my needs?,upgrade,108
+What’s the best way to transition from a monthly to an annual subscription?,upgrade,75
+There’s a bug in the settings menu that's making it impossible to adjust my preferences.,technical,88
+I'm tired of the limitations of my current plan. How can I upgrade ASAP?,upgrade,72
+I've reached out multiple times and still haven’t heard anything back. Awful!,complaint,77
+"I tried resetting my password, but the link you sent is broken.",technical,63
+Can I get a summary of premium features before I decide to upgrade?,upgrade,67
+"I would like to terminate my account, thank you.",cancellation,48
+"Is it just me, or is there a glitch in the payment section? I can't proceed with my purchase.",technical,93
+I requested a refund for the extra charge last month. Why hasn't it been processed?,billing,83
+I noticed that the image upload feature has been glitchy since the last update.,technical,79
+It's time for me to cancel my subscription; I've lost interest.,cancellation,63
+Let’s wrap this up—please terminate my subscription.,cancellation,52
+I believe I should have received a credit from my last billing cycle. Can you trace that for me?,billing,96
+I can't seem to connect to your server; it keeps timing out.,technical,60
+Can I upgrade my subscription to get access to all the premium features?,upgrade,72
+I received a notification about a billing error. Can you provide more details?,billing,78
+Can you check why the reports feature keeps crashing? I need it for work.,technical,73
+Why did my billing amount change without notice? I’m quite frustrated.,billing,70
+I'm getting a 401 error when trying to access the API. What does that mean?,api,75
+I’ve been disappointed time and time again with your service.,complaint,61
+"I thought the app was supposed to work offline, but it crashed when I lost connection.",technical,86
+I think I've been double billed for my subscription—can you check that?,billing,71
+I've had my issues brushed off too many times; this is unacceptable.,complaint,68
+Could you please cancel my account at your earliest convenience?,cancellation,64
+Why does the upload feature always fail halfway? It's so frustrating.,technical,69
+I'm quite unhappy and feel let down by your customer service.,complaint,61
+I can't believe how unhelpful your team has been lately.,complaint,56
+I want to switch to the annual plan because it seems like a better deal. How do I proceed?,upgrade,90
+Can I downgrade my plan without losing any important data?,upgrade,58
+I accidentally paid my bill twice. How do I get my money back?,billing,62
+Your service quality has really gone downhill; I'm seriously considering switching companies.,complaint,93
+I’m looking to upgrade but I’m not sure which plan is right for me.,upgrade,67
+Is there a way to test API calls without affecting my production data?,api,70
+I’d like to know if my payment history is available online.,billing,59
+Why does my recent invoice have fees that I don’t recognize?,billing,60
+Are there any SDKs available for integrating your API with Node.js?,api,67
+"It's frustrating trying to get help, and I feel ignored.",complaint,56
+I thought your company stood for quality service; this is far from it.,complaint,70
+The app is extremely slow today; it took ages to load my dashboard.,technical,67
+Is there a trial for the upgraded plans before I commit?,upgrade,56
+The notifications overlap with the app's content and are unreadable. That's really annoying!,technical,92
+I want to cancel my membership. It's not working out for me.,cancellation,60
+I keep seeing a '404 Not Found' error when I click on certain links.,technical,68
+"The connection drops constantly, making it impossible to use the app.",technical,69
+This service isn't working for me. Please proceed with the cancellation.,cancellation,72
+It seems like the app doesn't like my new device; it crashes constantly.,technical,72
+"I swear I paid my last bill, but now it shows as unpaid. What’s going on?",billing,73
+The search feature isn't returning any results; I really need it to work.,technical,73
+I need assistance clarifying the difference between these two charges on my bill.,billing,81
+My subscription fee went up unexpectedly. Can you explain why?,billing,62
+Can you guide me on how to upgrade my subscription to the Premium plan?,upgrade,71
+"The documentation mentions multiple endpoints, but I’m confused about which one to use for retrieving data.",api,107
+Is it possible to cancel my subscription online? I'm ready to end it.,cancellation,69
+I need to contest a charge that seems incorrect. What’s the process?,billing,68
+I expected much better from your company. This is just ridiculous.,complaint,66
+"I want to make sure I won't be charged again, so I need to cancel my plan.",cancellation,74
+I'm really frustrated and just want to cancel everything now.,cancellation,61
+I’m ready to cancel my membership. Just let me know how.,cancellation,56
+I’m not satisfied and would like to cancel my account immediately.,cancellation,66
+"Cancel my account, please. I've had enough.",cancellation,43
+"I'd like to cancel everything, thanks.",cancellation,38
+"I noticed an unexpected charge on my credit card this month, can you help me understand it?",billing,91
+Can I switch to the Pro subscription without any downtime?,upgrade,58
+Could you explain why there's a late fee on my account? I thought I paid on time.,billing,81
+"My request to the endpoint times out frequently, is there a known issue?",api,72
+I'm really interested in the extra features of the Premium subscription. How do I get that?,upgrade,91
+I’m starting to regret choosing your service; it's been such a hassle.,complaint,70
+I’ve decided to cancel my plan immediately.,cancellation,43
+What’s the process like to switch from one plan to another mid-billing cycle?,upgrade,77
+I have some questions about the features included in the Enterprise plan. Can you help?,upgrade,87
+The video playback is choppy and keeps lagging. It's super frustrating!,technical,71
+Can someone help me understand what perks come with the Pro version?,upgrade,68
+I’m currently on the Basic plan; how do I access the additional features of the Pro plan?,upgrade,89
+I can't figure out how to filter results when retrieving data from the API. Any tips?,api,85
+I'm done with my subscription. Please cancel it immediately.,cancellation,60
+I’m seeing a 'not found' error when I try to access my account settings.,technical,72
+How do I go about canceling my subscription? I don’t want to keep it.,cancellation,69
+Can you help me understand how to switch to the Premium subscription?,upgrade,69
+The latest update seems to have broken the analytics dashboard. What do I do?,technical,77
+I’m experiencing a 404 error when I try to access the help page.,technical,64
+Could you provide examples of requests for the product search endpoint?,api,71
+I'm getting constant 404 errors when trying to access certain features on the site.,technical,83
+I got charged for a service I didn’t use. Can you look into this?,billing,65
+It's extremely frustrating that my issue has not been addressed promptly.,complaint,73
+"Every time I reach out, it feels like I'm being ignored—it’s beyond frustrating.",complaint,80
+The filters on the report generation aren’t functioning as they should.,technical,71
+It feels like I'm speaking to a brick wall; nobody is helping me.,complaint,65
+"Every time I contact you, it ends in more confusion and frustration.",complaint,68
+The screen freezes when I try to upload a photo.,technical,48
+"I attempted to pay my invoice, but it didn't go through. Can you help me resolve this?",billing,86
+I want the add-ons that come with the Enterprise plan. How can I get those?,upgrade,75
+I want to downgrade my current subscription. How do I do that?,upgrade,62
+What are the maximum requests I can make per minute on the pro plan?,api,68
+Can you please help me with terminating my subscription?,cancellation,56
+I need some help with the SDK. It feels a bit complicated for what I'm trying to do.,api,84
+I've decided to discontinue my service. Please cancel my account.,cancellation,65
+Can I set up automatic payments for my subscription? I want to avoid missing a bill.,billing,84
+Are there any limitations I should know about when using the API?,api,65
+What should I do if my webhook endpoint receives a 500 error?,api,61
+"I've set up the webhook, but it hasn’t triggered any events. What should I check?",api,81
+The way my previous inquiries were handled was just unacceptable.,complaint,65
+I want to make sure I won't be billed again next month.,cancellation,55
+What options do I have for upgrading if I want to keep my current billing cycle?,upgrade,80
+"Can I use the API for bulk data uploads, or is there a limit per request?",api,73
+"I’m not satisfied, so I want to cancel my subscription immediately.",cancellation,67
+I'm fed up. I've wasted too much time trying to resolve this.,complaint,61
+I can't believe how poorly I was treated when I reached out for help.,complaint,69
+"I've been very patient, but my patience is running thin with this service.",complaint,74
+I’ve decided I don’t want to continue with my plan. Please cancel it.,cancellation,69
+"I’m considering upgrading, but what happens if I want to go back to my old plan?",upgrade,80
+"I've reached out several times, but no one seems to care.",complaint,57
+I'm having trouble figuring out the correct endpoint for retrieving transactions.,api,81
+I cancelled my service last month but I still got billed this time. What's going on?,billing,84
+"I keep waiting for a response, but nothing ever comes.",complaint,54
+"I’m done with this, so please cancel everything related to my account.",cancellation,70
+I am growing increasingly frustrated with the lack of response.,complaint,63
+"I just want to confirm that I won’t be charged again, so please cancel my subscription.",cancellation,87
+I'm considering switching to the Premium subscription. What are the benefits?,upgrade,77
+"I don't plan to use this anymore, so I’d like to cancel.",cancellation,56
+My app isn't responding to webhook requests. What should I check?,api,65
+Can I upgrade my plan right now?,upgrade,32
+I need to know how many requests I can make per minute with the basic plan.,api,75
+How can I update my payment method for future invoices?,billing,55
+I want to throw in the towel – cancel my subscription.,cancellation,54
+"I noticed an unexpected charge on my credit card this month, can you explain that?",billing,82
+I received a notification about a price increase. When does that take effect?,billing,77
+I'm a bit fed up with my current plan. Can I downgrade it and keep some of the features?,upgrade,88
+What should I do if the access token for the API is expired?,api,60
+I'm experiencing a constant timeout issue when using the search feature.,technical,72
+I feel ignored and undervalued as a customer.,complaint,45
+"I thought things would improve, but I'm even more frustrated now.",complaint,65
+I can't believe how long I've been left in the dark about my concerns.,complaint,70
+Can you provide me with a detailed breakdown of my recent charges?,billing,66
+I’d like to cancel my trial before I get charged.,cancellation,49
+I need to dispute a charge on my last bill. What’s the process?,billing,63
+How do I go about cancelling my service altogether?,cancellation,51
+"Every time I reach out, I feel like I'm talking to a wall; this is frustrating!",complaint,79
+Please end my subscription; it’s not meeting my needs anymore.,cancellation,62
+Could you outline the differences between the plans so I can decide on an upgrade?,upgrade,82
+What’s included if I decide to upgrade to your Plus plan?,upgrade,57
+Can you explain how to set up webhooks? I'm feeling a bit lost.,api,63
+I’m done with this service. Cancel my account now.,cancellation,50
+Can you please assist me in closing my account? I won’t be needing it.,cancellation,70
+"I've been a loyal customer, but this is pushing me away.",complaint,56
+How long does the process take to upgrade my current subscription?,upgrade,66
+I’m frustrated with my subscription; it's time for me to cancel it.,cancellation,67
+"I followed the steps for OAuth, but I'm stuck on the redirect URI part. Help?",api,77
+I wish to terminate my subscription effective immediately.,cancellation,58
+What happens to my current features if I decide to upgrade my subscription?,upgrade,75
+"The notifications aren’t working, and I’m missing important updates.",technical,68
+I need to authenticate with multiple accounts via the API. How can I do that?,api,77
+Why is the loading time on the application taking forever? It's quite frustrating!,technical,82
+"I just want someone to listen to my concerns, is that too much to ask?",complaint,70
+"I've had such a terrible experience with your support team, it's unbelievable.",complaint,78
+I’ve made up my mind; cancel my subscription immediately.,cancellation,57
+How long does it take for the upgrade to take effect after I request it?,upgrade,72
+How do I change my payment method for my subscription? I need help!,billing,67
+"The app has been loading forever, it feels like it’s stuck in a loop.",technical,69
+How do I make sure I'm using the latest version of your API endpoints?,api,70
+"I set up a webhook, but it’s not receiving any data. What could be going wrong?",api,79
+I want to change my subscription to the Annual plan. Is that easy to do?,upgrade,72
+"I'm trying to integrate the API with my app, but the responses are really slow. Any tips?",api,89
+"I just want to confirm, is upgrading immediate?",upgrade,47
+"This service isn't for me, so I want to cancel my subscription now.",cancellation,67
+I’ve been thinking about switching to an annual subscription. How does that work?,upgrade,81
+I’m tired of having to chase after support just to get any answers.,complaint,67
+I want to dispute a charge that I don’t recognize on my bill.,billing,61
+I don’t know how you can call this customer service.,complaint,52
+Is there a way to dispute a charge? I don't recognize one on my statement.,billing,74
+Something’s wrong with the checkout process; it keeps giving me an error.,technical,73
+I'm not happy with my current plan and I'd like to upgrade. What do I need to do?,upgrade,81
+Can you please check if my payment went through? I don't see it reflected in my account.,billing,88
+I don't want to keep my account active anymore. Please cancel it.,cancellation,65
+"I've tried everything, and no one seems to care. It's disappointing.",complaint,68
+What’s included in the upgrade from standard to premium?,upgrade,56
+I'm currently on the Basic plan and would like to switch to the Standard. What do I need to do?,upgrade,95
+I'm really confused about this invoice. It doesn't match what I expected to pay.,billing,80
+I noticed the API response times are slower than usual. Is there a known issue?,api,79
+"I was expecting help, but instead, I’ve just faced more problems.",complaint,65
+"I received a notification that my card was charged, but I thought I canceled my subscription. Can you confirm?",billing,110
+"I've changed my mind, and I want to cancel my plan.",cancellation,51
+I want to ensure my data is safe before I switch to the upgraded plan. Can you confirm?,upgrade,87
+My calendar events won't save after I create them; it's frustrating.,technical,68
+"Cut my subscription off, please. I don’t want to keep it.",cancellation,57
+"My application is not receiving the webhook notifications, what could be the issue?",api,83
+My integration isn't working as expected—can you help me troubleshoot?,api,70
+Can I upgrade to the Premium plan for just one month?,upgrade,53
+Is there any penalty if I decide to downgrade my plan?,upgrade,54
+"I’d like to cancel my account, how do I go about that?",cancellation,54
+The mobile version is super slow today—it's almost unusable!,technical,60

@@ -1,0 +1,126 @@
+{
+  "accuracy": 0.9949,
+  "macro_precision": 0.9949,
+  "macro_recall": 0.9949,
+  "macro_f1": 0.9949,
+  "weighted_precision": 0.9949,
+  "weighted_recall": 0.9949,
+  "weighted_f1": 0.9949,
+  "classification_report": {
+    "api": {
+      "precision": 1.0,
+      "recall": 0.9949238578680203,
+      "f1-score": 0.9974554707379135,
+      "support": 197.0
+    },
+    "billing": {
+      "precision": 0.9848484848484849,
+      "recall": 0.9898477157360406,
+      "f1-score": 0.9873417721518988,
+      "support": 197.0
+    },
+    "cancellation": {
+      "precision": 0.9946524064171123,
+      "recall": 0.9946524064171123,
+      "f1-score": 0.9946524064171123,
+      "support": 187.0
+    },
+    "complaint": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 195.0
+    },
+    "technical": {
+      "precision": 0.9949494949494949,
+      "recall": 0.9949494949494949,
+      "f1-score": 0.9949494949494949,
+      "support": 198.0
+    },
+    "upgrade": {
+      "precision": 0.9948979591836735,
+      "recall": 0.9948979591836735,
+      "f1-score": 0.9948979591836735,
+      "support": 196.0
+    },
+    "accuracy": 0.9948717948717949,
+    "macro avg": {
+      "precision": 0.9948913908997943,
+      "recall": 0.994878572359057,
+      "f1-score": 0.9948828505733488,
+      "support": 1170.0
+    },
+    "weighted avg": {
+      "precision": 0.9948847448847449,
+      "recall": 0.9948717948717949,
+      "f1-score": 0.9948761169652076,
+      "support": 1170.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      196,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      195,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      186,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      195,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      197,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      195
+    ]
+  ],
+  "classes": [
+    "api",
+    "billing",
+    "cancellation",
+    "complaint",
+    "technical",
+    "upgrade"
+  ],
+  "avg_inference_latency_ms": 0.04,
+  "model_architecture": "Calibrated Linear Support Vector Machine (Platt Scaling) + TF-IDF (1,2 n-grams)",
+  "dataset_name": "cngchis/Support-Ticket-Router-12K-Cleaned",
+  "training_samples": 10523,
+  "test_samples": 1170,
+  "cross_validation_splits": 5,
+  "baseline_lr_cv_f1": 0.9905,
+  "svm_cv_f1": 0.9935
+}

@@ -1,0 +1,20 @@
+TicketSense: Model Benchmark & Evaluation Report
+Dataset: cngchis/Support-Ticket-Router-12K-Cleaned (12,000 Tickets)
+Architecture: Calibrated Linear Support Vector Machine (Platt Scaling) + TF-IDF (1,2 n-grams)
+Accuracy: 99.49%
+Macro Precision: 99.49%
+Macro Recall: 99.49%
+Macro F1-Score: 99.49%
+
+              precision    recall  f1-score   support
+
+         api     1.0000    0.9949    0.9975       197
+     billing     0.9848    0.9898    0.9873       197
+cancellation     0.9947    0.9947    0.9947       187
+   complaint     1.0000    1.0000    1.0000       195
+   technical     0.9949    0.9949    0.9949       198
+     upgrade     0.9949    0.9949    0.9949       196
+
+    accuracy                         0.9949      1170
+   macro avg     0.9949    0.9949    0.9949      1170
+weighted avg     0.9949    0.9949    0.9949      1170
